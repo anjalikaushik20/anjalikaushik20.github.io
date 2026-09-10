@@ -2031,3 +2031,101 @@ section#resume {
     padding-right: 20px 15px;
   }
 }
+
+/*--------------------------------------------------------------
+# Project link chips, tags and media captions
+--------------------------------------------------------------*/
+.project-links {
+  margin-top: 14px;
+  margin-left: 80px;
+}
+
+.resume-item .project-links {
+  margin-left: 0;
+}
+
+.project-links .btn-link {
+  margin-right: 8px;
+  margin-bottom: 8px;
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(20, 157, 221, 0.1);
+  color: #149ddd;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.project-links .btn-link:hover {
+  background: #149ddd;
+  color: #fff;
+  text-decoration: none;
+}
+
+.project-tag {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 8px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #149ddd;
+  background: rgba(20, 157, 221, 0.12);
+  border-radius: 12px;
+}
+
+.media-caption {
+  font-size: 12px;
+  color: #6c757d;
+  font-style: italic;
+  text-align: center;
+  margin-top: 6px;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+
+/* Keep figure panels in the narrower media columns to a sane height */
+.services .row .col-lg-5 .row .img-container img {
+  height: 150px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.services .description code {
+  font-size: 12px;
+  padding: 1px 5px;
+  background: #f1f5f9;
+  color: #173b6c;
+  border-radius: 3px;
+}
+
+@media (max-width: 991px) {
+  .services .description,
+  .project-links {
+    margin-left: 0;
+  }
+}
+
+/* Symposium poster gets more room than the standard figure panels */
+.services .row .col-lg-6 .row.swrs-media .img-container img {
+  height: 330px;
+  object-fit: contain;
+  background: #fff;
+}
+
+@media (max-width: 575px) {
+  .services .row .col-lg-6 .row.swrs-media .img-container img {
+    height: 220px;
+  }
+}
+
+/* Publication photo */
+.publications .publication-item .img-container img {
+  max-height: 260px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
