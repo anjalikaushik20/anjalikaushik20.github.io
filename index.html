@@ -443,13 +443,12 @@
               <div class="icon"><i class="icofont-robot"></i></div>
               <h4 class="title">Assembly Planning with the Burr Puzzle <span class="project-tag">Thesis</span></h4>
               <p class="description">January 2025 - Present &nbsp;·&nbsp; RISE Labs, ASU <br>
-                • A 6-piece burr puzzle is a hard assembly instance for two reasons: it is <em>non-monotone</em> (pieces must be repositioned, not just placed once) and its internal clearances are <em>zero</em> at the moment of insertion. This work plans a full assembly sequence under both constraints for a dual-arm ABB YuMi.<br>
-                • Defined a novel <strong>corner-to-corner (vertex-based) action space</strong>: an action mates a chosen corner of a moving piece onto a corner of a piece already on the floor, with feasibility decided by swept-volume collision checks, bottom-support tests, and an arm budget that models one gripper, two grippers, or unlimited support.<br>
-                • Search is <strong>assembly-by-disassembly</strong> with a pruned n-step lookahead finished by a truncated greedy rollout, which is what rescues the distance heuristic from the interlocking structure that traps a purely greedy planner.<br>
-                • Validated the pick-and-place sequence in <strong>ABB RobotStudio</strong> with RAPID motion programming and transferred it to the physical ABB IRB 14000 YuMi; the MuJoCo scene is converted from the real robot URDF (32 bodies, 60 DoF, 16 actuators) for headless rollout.<br>
-                • Presented initial results as <em>Dynamic Programming in Cooperative Autonomous Assembly</em> (with Max Gao) at the <strong>Southwest Robotics Symposium</strong>, November 2025. Current direction extends the framework toward full sim-to-real bimanual manipulation with robot dynamics and camera-based perception.
+                A 6-piece burr puzzle is a hard assembly instance: it is <em>non-monotone</em> (pieces must be repositioned, not just placed once) and its clearances are <em>zero</em> at insertion. This thesis plans a full assembly sequence under both constraints for a dual-arm ABB YuMi, using a corner-to-corner action space and a pruned-lookahead search that plans the disassembly and reverses it. The sequence was validated in ABB RobotStudio and transferred to the physical robot, and presented at the Southwest Robotics Symposium 2025.
               </p>
               <div class="project-links">
+                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#burrDetails" role="button" aria-expanded="false" aria-controls="burrDetails">
+                  <i class="icofont-plus-circle"></i> <span class="details-label">Project details</span>
+                </a>
                 <a href="https://github.com/anjalikaushik20/Robotic-Assembly" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
               </div>
             </div>
@@ -480,134 +479,136 @@
                 </div>
                 <div class="col-6">
                   <div class="img-container burr-puzzle-gif mb-3">
-                    <a href="assets/images/Projects/burrpuzzle/mujoco_scene_preview.png" data-gall="portfolioGallery" class="venobox" title="YuMi scene in MuJoCo, converted from the real ROS URDF">
-                      <img src="assets/images/Projects/burrpuzzle/mujoco_scene_preview.png" class="img-fluid rounded shadow" alt="ABB YuMi scene in MuJoCo">
+                    <a href="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" data-gall="portfolioGallery" class="venobox" title="Presenting at the Southwest Robotics Symposium, November 2025">
+                      <img src="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" class="img-fluid rounded shadow" alt="Presenting at the Southwest Robotics Symposium 2025">
                     </a>
                   </div>
                 </div>
               </div>
-              <p class="media-caption">One-arm vs. two-arm assembly · the 3D-printed burr · the YuMi MuJoCo scene — click any panel to enlarge.</p>
+              <p class="media-caption">One-arm vs. two-arm assembly · the 3D-printed burr · presenting at SWRS 2025.</p>
             </div>
           </div>
         </div>
 
-        <div class="row project-row align-items-center">
-          <div class="col-lg-7" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-search-2"></i></div>
-              <h4 class="title">How the Planner Searches</h4>
-              <p class="description">
-                • <strong>Action.</strong> For each piece the planner extracts vertices where three mutually orthogonal edge directions meet, then translates the moving piece linearly until a chosen pair of corners coincides — a discrete, geometry-derived action space rather than a sampled one.<br>
-                • <strong>Feasibility.</strong> A candidate translation is interpolated in fixed steps and collision-checked against every other active piece, with a bottom-contact test standing in for stability.<br>
-                • <strong>Search.</strong> From each state the branch tree is pruned at every level, expanded for an n-step lookahead, and each surviving branch is finished with a truncated greedy rollout; the move with the best cumulative score is committed.<br>
-                • <strong>Ongoing.</strong> A parallel study asks whether a large language model, given solved sub-puzzle traces in context, can propose feasible moves without search — every method adjudicated by the same geometry predicate so the comparison is apples-to-apples. Write-up in progress.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-5" data-aos="fade-up">
-            <div class="row">
-              <div class="col-12">
+        <div class="collapse project-details" id="burrDetails">
+          <div class="details-inner">
+
+            <h5 class="detail-heading"><i class="icofont-cube"></i> The action space</h5>
+            <div class="row align-items-center">
+              <div class="col-lg-7">
+                <p class="detail-text">
+                  For each piece the planner extracts vertices where three mutually orthogonal edges meet, and an action translates the moving piece linearly until a chosen pair of corners coincides &mdash; a discrete, geometry-derived action space rather than a sampled one. Feasibility is decided by interpolating along the translation and collision-checking against every other active piece, plus a bottom-support test and an arm budget that models one gripper, two grippers, or unlimited support.
+                </p>
+              </div>
+              <div class="col-lg-5">
                 <div class="img-container mb-3">
                   <a href="assets/images/Projects/burrpuzzle/vertex_to_vertex.png" data-gall="portfolioGallery" class="venobox" title="The corner-to-corner action">
                     <img src="assets/images/Projects/burrpuzzle/vertex_to_vertex.png" class="img-fluid rounded shadow" alt="Corner-to-corner action space">
                   </a>
                 </div>
               </div>
-              <div class="col-12">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/search_strategy.png" data-gall="portfolioGallery" class="venobox" title="Pruned lookahead with greedy rollout">
-                    <img src="assets/images/Projects/burrpuzzle/search_strategy.png" class="img-fluid rounded shadow" alt="Pruned lookahead and greedy rollout search strategy">
-                  </a>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/motion.png" data-gall="portfolioGallery" class="venobox" title="One stage: candidate translations, the interpolated feasibility check, and the committed state">
-                    <img src="assets/images/Projects/burrpuzzle/motion.png" class="img-fluid rounded shadow" alt="Candidate translations, feasibility check and committed state">
-                  </a>
-                </div>
-              </div>
             </div>
-            <p class="media-caption">The corner-to-corner action space, the pruned-lookahead search, and one stage of planning &mdash; candidate translations, the interpolated feasibility check, and the committed state.</p>
-          </div>
-        </div>
 
-        <div class="row project-row align-items-center">
-          <div class="col-lg-7" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-gears"></i></div>
-              <h4 class="title">Planned Sequences: Assembly and Disassembly</h4>
-              <p class="description">
-                The sequence is searched backwards from the interlocked goal state and then reversed, because disassembly is the easier direction to search: every removal is a move away from a fully constrained pose, while assembly must find the one entry order that does not deadlock. The animations show the same solution played in both directions, alongside the scattered start and interlocked goal states.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-5" data-aos="fade-up">
-            <div class="row">
-              <div class="col-6">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/assembly_sequence.gif" data-gall="portfolioGallery" class="venobox" title="Planned assembly sequence">
-                    <img src="assets/images/Projects/burrpuzzle/assembly_sequence.gif" class="img-fluid rounded shadow" alt="Planned assembly sequence">
-                  </a>
-                </div>
+            <h5 class="detail-heading"><i class="icofont-search-2"></i> The search</h5>
+            <div class="row align-items-center">
+              <div class="col-lg-7">
+                <p class="detail-text">
+                  From each state the branch tree is pruned at every level, expanded for an n-step lookahead, and each surviving branch finished with a truncated greedy rollout; the move with the best cumulative score is committed. Accepting short-term sub-optimal moves this way is what rescues the goal-distance heuristic from the interlocking structure that traps a purely greedy planner.
+                </p>
               </div>
-              <div class="col-6">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/disassembly_sequence.gif" data-gall="portfolioGallery" class="venobox" title="Planned disassembly sequence">
-                    <img src="assets/images/Projects/burrpuzzle/disassembly_sequence.gif" class="img-fluid rounded shadow" alt="Planned disassembly sequence">
-                  </a>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/initial_position.png" data-gall="portfolioGallery" class="venobox" title="Start state: pieces scattered, target ghosted">
-                    <img src="assets/images/Projects/burrpuzzle/initial_position.png" class="img-fluid rounded shadow" alt="Start state of the burr puzzle">
-                  </a>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/final_position.png" data-gall="portfolioGallery" class="venobox" title="Goal state: interlocked assembly">
-                    <img src="assets/images/Projects/burrpuzzle/final_position.png" class="img-fluid rounded shadow" alt="Goal state of the burr puzzle">
-                  </a>
+              <div class="col-lg-5">
+                <div class="row">
+                  <div class="col-6">
+                    <div class="img-container mb-3">
+                      <a href="assets/images/Projects/burrpuzzle/search_strategy.png" data-gall="portfolioGallery" class="venobox" title="Pruned lookahead with greedy rollout">
+                        <img src="assets/images/Projects/burrpuzzle/search_strategy.png" class="img-fluid rounded shadow" alt="Pruned lookahead and greedy rollout">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="img-container mb-3">
+                      <a href="assets/images/Projects/burrpuzzle/motion.png" data-gall="portfolioGallery" class="venobox" title="One stage: candidate translations, the feasibility check, and the committed state">
+                        <img src="assets/images/Projects/burrpuzzle/motion.png" class="img-fluid rounded shadow" alt="One planning stage">
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
-            <p class="media-caption">Assembly and disassembly animations · start and goal states.</p>
-          </div>
-        </div>
 
-        <div class="row project-row align-items-center">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-presentation"></i></div>
-              <h4 class="title">Southwest Robotics Symposium 2025 <span class="project-tag">Poster</span></h4>
-              <p class="description">November 2025 &nbsp;·&nbsp; Arizona State University <br>
-                • Presented <em>Dynamic Programming in Cooperative Autonomous Assembly</em> &mdash; independent research with Max Gao &mdash; on building a physics-aware assembly planner for complex interlocking connections.<br>
-                • The poster makes the case for going beyond manually sequenced or heuristic assembly plans: those do not scale to diverse assemblies, and interlocking connections need a formulation that reasons about geometry and support directly.<br>
-                • Presented the corner-to-corner action space, the goal-distance heuristic, and multi-step lookahead that accepts short-term sub-optimal actions to find better long-term ones &mdash; then reverses a disassembly plan into an assembly plan.<br>
-                • Reported plans generated for <strong>one-, two-, and unlimited-arm configurations</strong>, with more arms reducing the number of required actions, and pruned lookahead bringing computation down to the order of minutes.
-              </p>
+            <h5 class="detail-heading"><i class="icofont-gears"></i> Assembly by disassembly</h5>
+            <div class="row align-items-center">
+              <div class="col-lg-7">
+                <p class="detail-text">
+                  The sequence is searched backwards from the interlocked goal and then reversed, because disassembly is the easier direction: every removal moves away from a fully constrained pose, while assembly must find the one entry order that does not deadlock. Plans were generated for one-, two-, and unlimited-arm budgets, with more arms reducing the number of required actions.
+                </p>
+              </div>
+              <div class="col-lg-5">
+                <div class="row">
+                  <div class="col-6">
+                    <div class="img-container mb-3">
+                      <a href="assets/images/Projects/burrpuzzle/assembly_sequence.gif" data-gall="portfolioGallery" class="venobox" title="Planned assembly sequence">
+                        <img src="assets/images/Projects/burrpuzzle/assembly_sequence.gif" class="img-fluid rounded shadow" alt="Planned assembly sequence">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="img-container mb-3">
+                      <a href="assets/images/Projects/burrpuzzle/disassembly_sequence.gif" data-gall="portfolioGallery" class="venobox" title="Planned disassembly sequence">
+                        <img src="assets/images/Projects/burrpuzzle/disassembly_sequence.gif" class="img-fluid rounded shadow" alt="Planned disassembly sequence">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="img-container mb-3">
+                      <a href="assets/images/Projects/burrpuzzle/initial_position.png" data-gall="portfolioGallery" class="venobox" title="Start state: pieces scattered, target ghosted">
+                        <img src="assets/images/Projects/burrpuzzle/initial_position.png" class="img-fluid rounded shadow" alt="Start state">
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="img-container mb-3">
+                      <a href="assets/images/Projects/burrpuzzle/final_position.png" data-gall="portfolioGallery" class="venobox" title="Goal state: the interlocked assembly">
+                        <img src="assets/images/Projects/burrpuzzle/final_position.png" class="img-fluid rounded shadow" alt="Goal state">
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="row swrs-media">
-              <div class="col-7">
+
+            <h5 class="detail-heading"><i class="icofont-robot"></i> From simulation to the robot</h5>
+            <div class="row align-items-center">
+              <div class="col-lg-7">
+                <p class="detail-text">
+                  The pick-and-place sequence was validated in ABB RobotStudio with RAPID motion programming and transferred to the physical ABB IRB 14000 YuMi. A MuJoCo scene converted from the real robot's URDF (32 bodies, 60 DoF, 16 actuators) carries the six pieces as free bodies for headless rollout. Current work brings gripper access, arm collision and reach into the scoring itself, so a move no arm can perform is rejected at the stage that proposed it.
+                </p>
+              </div>
+              <div class="col-lg-5">
                 <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/swrs_poster.jpeg" data-gall="portfolioGallery" class="venobox" title="Dynamic Programming in Cooperative Autonomous Assembly — SWRS 2025 poster">
-                    <img src="assets/images/Projects/burrpuzzle/swrs_poster.jpeg" class="img-fluid rounded shadow" alt="SWRS 2025 poster: Dynamic Programming in Cooperative Autonomous Assembly">
+                  <a href="assets/images/Projects/burrpuzzle/mujoco_scene_preview.png" data-gall="portfolioGallery" class="venobox" title="The YuMi scene in MuJoCo, converted from the real ROS URDF">
+                    <img src="assets/images/Projects/burrpuzzle/mujoco_scene_preview.png" class="img-fluid rounded shadow" alt="YuMi scene in MuJoCo">
                   </a>
                 </div>
               </div>
-              <div class="col-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" data-gall="portfolioGallery" class="venobox" title="Presenting at the Southwest Robotics Symposium, November 2025">
-                    <img src="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" class="img-fluid rounded shadow" alt="Anjali Kaushik presenting at the Southwest Robotics Symposium 2025">
+            </div>
+
+            <h5 class="detail-heading"><i class="icofont-presentation"></i> Southwest Robotics Symposium 2025</h5>
+            <div class="row align-items-center">
+              <div class="col-lg-7">
+                <p class="detail-text">
+                  Presented <em>Dynamic Programming in Cooperative Autonomous Assembly</em>, independent research with Max Gao, arguing that manually sequenced or heuristic assembly plans do not scale to diverse assemblies and that interlocking connections need a formulation reasoning directly about geometry and support. A parallel study asks whether a language model, given solved sub-puzzle traces in context, can propose feasible moves without search &mdash; write-up in progress.
+                </p>
+              </div>
+              <div class="col-lg-5">
+                <div class="img-container mb-3 poster-figure">
+                  <a href="assets/images/Projects/burrpuzzle/swrs_poster.jpeg" data-gall="portfolioGallery" class="venobox" title="Dynamic Programming in Cooperative Autonomous Assembly — SWRS 2025">
+                    <img src="assets/images/Projects/burrpuzzle/swrs_poster.jpeg" class="img-fluid rounded shadow" alt="SWRS 2025 poster">
                   </a>
                 </div>
               </div>
             </div>
-            <p class="media-caption">The poster, and presenting it at the symposium &mdash; click to enlarge.</p>
+
           </div>
         </div>
 
