@@ -105,44 +105,10 @@
         <div class="row">
           <div class="col-lg-4" data-aos="fade-right">
             <img src="assets/images/Potrait.jpg" class="img-fluid rounded shadow" alt="Anjali Kaushik">
-            <!-- Education Section -->
-            <div class="row mt-3">
-              <!-- ASU Education Column -->
-              <div class="col-md-6 col-lg-12 mb-3">
-                <div class="info-box">
-                  <h6 class="info-title"><i class="icofont-university mr-2"></i>Arizona State University</h6>
-                  <div class="education-item">
-                    <div class="degree">
-                      <i class="icofont-graduate"></i> Master of Computer Science
-                    </div>
-                    <div class="education-details">
-                      <div class="edu-info"><i class="icofont-calendar"></i> Aug 2024 - May 2026 (expected)</div>
-                      <div class="edu-info"><i class="icofont-chart-line"></i> CGPA: 3.72/4</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              
-              <!-- VIT Education Column -->
-              <div class="col-md-6 col-lg-12 mb-3">
-                <div class="info-box">
-                  <h6 class="info-title"><i class="icofont-university mr-2"></i>VIT Bhopal University</h6>
-                  <div class="education-item">
-                    <div class="degree">
-                      <i class="icofont-graduate"></i> B.Tech in Computer Science
-                    </div>
-                    <div class="education-details">
-                      <div class="edu-info"><i class="icofont-calendar"></i> Jul 2018 - May 2022</div>
-                      <div class="edu-info"><i class="icofont-chart-line"></i> CGPA: 8.99/10</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
           
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Robot Learning & Machine Learning Systems Researcher</h3>
+            <h3>Robot Learning & Machine Learning Researcher</h3>
             <p class="font-italic">
               Computer Science master's student working on assembly planning for dual-arm robots, and on making large models train and run faster.
             </p>
@@ -150,14 +116,48 @@
             <div class="row about-text">
               <div class="col-lg-12">
                 <p>
-                  I'm finishing my Master's in Computer Science at <strong>Arizona State University</strong>, where my thesis at <strong>RISE Labs</strong> (advised by Dr. Wenlong Zhang) plans robotic assembly sequences for a 6-piece burr puzzle on a dual-arm ABB YuMi — a problem that is non-monotone and has zero clearance at insertion, so it breaks the assumptions most pick-and-place planners are built on. In parallel, at ASU's <strong>Knowledge Discovery &amp; Data Mining group</strong>, I work on diversity and mode collapse in LLM math reasoning and on simulation-to-decision frameworks, and I co-authored <strong>DELTA</strong> (ICDM 2025) on privacy-preserving data reprogramming.
+                  My thesis at <strong>RISE Labs</strong> (advised by Dr. Wenlong Zhang) plans robotic assembly sequences for a 6-piece burr puzzle on a dual-arm ABB YuMi &mdash; a problem that is non-monotone with zero clearance at insertion, so it breaks the assumptions most pick-and-place planners rest on. At ASU's <strong>Knowledge Discovery &amp; Data Mining group</strong> I work on mode collapse in LLM reasoning and simulation-to-decision frameworks, and co-authored <strong>DELTA</strong> (ICDM 2025).
                 </p>
                 <p>
-                  The thread running through it is that I like problems where the geometry, the learning and the systems all have to be right at once: writing a Triton FlashAttention kernel and measuring it against the memory roofline, auditing a robot teleoperation dataset frame by frame before fine-tuning a 7B vision-language-action model on it, or getting a planned sequence off the screen and onto a real robot. Before graduate school I spent two years at <strong>Shell</strong> as an Analytics Engineer, where a computer-vision lube-monitoring system I worked on is patent-pending and serves 500+ ships daily.
+                  I like problems where the geometry, the learning and the systems all have to be right at once. Before graduate school I spent two years at <strong>Shell</strong> as an Analytics Engineer.
                 </p>
               </div>
             </div>
-            
+
+              <!-- Education Section -->
+              <div class="row mt-4">
+                <!-- ASU Education Column -->
+                <div class="col-md-6 mb-3">
+                  <div class="info-box">
+                    <h6 class="info-title"><i class="icofont-university mr-2"></i>Arizona State University</h6>
+                    <div class="education-item">
+                      <div class="degree">
+                        <i class="icofont-graduate"></i> Master of Computer Science
+                      </div>
+                      <div class="education-details">
+                        <div class="edu-info"><i class="icofont-calendar"></i> Aug 2024 - May 2026 (expected)</div>
+                        <div class="edu-info"><i class="icofont-chart-line"></i> CGPA: 3.72/4</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- VIT Education Column -->
+                <div class="col-md-6 mb-3">
+                  <div class="info-box">
+                    <h6 class="info-title"><i class="icofont-university mr-2"></i>VIT Bhopal University</h6>
+                    <div class="education-item">
+                      <div class="degree">
+                        <i class="icofont-graduate"></i> B.Tech in Computer Science
+                      </div>
+                      <div class="education-details">
+                        <div class="edu-info"><i class="icofont-calendar"></i> Jul 2018 - May 2022</div>
+                        <div class="edu-info"><i class="icofont-chart-line"></i> CGPA: 8.99/10</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
           </div>
           <!-- Technical Expertise Section (Full Width) -->
           <div class="row mt-3">
@@ -406,7 +406,7 @@
               <div class="icon"><i class="icofont-robot"></i></div>
               <h4 class="title">Assembly Planning with the Burr Puzzle <span class="project-tag">Thesis</span></h4>
               <p class="description">January 2025 - Present &nbsp;·&nbsp; RISE Labs, ASU <br>
-                A 6-piece burr puzzle is a hard assembly instance: it is <em>non-monotone</em> (pieces must be repositioned, not just placed once) and its clearances are <em>zero</em> at insertion. This thesis plans a full assembly sequence under both constraints for a dual-arm ABB YuMi, using a corner-to-corner action space and a pruned-lookahead search that plans the disassembly and reverses it. The sequence was validated in ABB RobotStudio and transferred to the physical robot, and presented at the Southwest Robotics Symposium 2025.
+                A 6-piece burr puzzle is a hard assembly instance: it is <em>non-monotone</em> and its clearances are <em>zero</em> at insertion. This thesis plans a full assembly sequence for a dual-arm ABB YuMi using a corner-to-corner action space and a pruned-lookahead search that plans the disassembly and reverses it, validated in ABB RobotStudio and transferred to the physical robot.
               </p>
               <div class="project-links">
                 <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#burrDetails" role="button" aria-expanded="false" aria-controls="burrDetails">
@@ -581,8 +581,7 @@
               <div class="icon"><i class="icofont-game"></i></div>
               <h4 class="title">Robotic Chess Player using Foundation Models</h4>
               <p class="description">May 2025 - August 2025 <br>
-                • Built an end-to-end synthetic data generation pipeline that converts chess games in PGN notation into robot demonstrations, using a state machine and operational space control with a UR5 manipulator to physically play the games on a board in MuJoCo.<br>
-                • Fine-tuned the Pi0 vision-language-action foundation model on those synthetic demonstrations, and proposed an extension in which a single black-box model handles both game reasoning and low-level motion planning.
+                Converted chess games in PGN notation into robot demonstrations, using a state machine and operational space control with a UR5 manipulator to play the games on a board in MuJoCo, then fine-tuned the Pi0 vision-language-action model on them.
               </p>
             </div>
           </div>
@@ -591,8 +590,7 @@
               <div class="icon"><i class="icofont-key"></i></div>
               <h4 class="title">Door-Opening Policy with TD3</h4>
               <p class="description">June 2025 <br>
-                • Trained a Twin Delayed DDPG (TD3) agent to open a door with a Franka Panda arm in the robosuite <code>Door</code> environment, under joint-velocity control at 20 Hz with a 300-step horizon.<br>
-                • Implemented the agent from scratch in PyTorch — twin critics, delayed and soft target updates, target-action smoothing noise, and a fixed-size replay buffer — with checkpointing and TensorBoard logging over training runs of up to 10,000 episodes.
+                TD3 agent implemented from scratch in PyTorch &mdash; twin critics, delayed and soft target updates, action smoothing, replay buffer &mdash; trained to open a door with a Franka Panda arm in robosuite under joint-velocity control.
               </p>
               <div class="project-links">
                 <a href="https://github.com/anjalikaushik20/door-robot" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
@@ -612,12 +610,10 @@
               <div class="icon"><i class="icofont-speed-meter"></i></div>
               <h4 class="title">FlashAttention for Llama Inference, in Triton and CUDA</h4>
               <p class="description">January 2025 - May 2025 &nbsp;·&nbsp; CSE 524, Machine Learning Acceleration <br>
-                • Attention is <strong>memory-bound, not compute-bound</strong>: a naive implementation writes the full N×N score matrix out to HBM, reloads it for softmax, writes it back, and reloads it again for the second matmul — so the GPU idles on memory traffic while on-chip SRAM runs an order of magnitude faster than HBM.<br>
-                • Implemented FlashAttention-style attention as a hand-written <code>@triton.jit</code> kernel that tiles Q/K/V into SRAM-sized blocks and fuses matmul → softmax → matmul into one kernel, using the <strong>online (streaming) softmax</strong> algorithm — a running max and normalizer per query row, with the output accumulator rescaled whenever the running max shifts — so the result is mathematically identical to standard softmax attention.<br>
-                • Swapped that kernel into a Llama decoder block, keeping RMSNorm, RoPE, grouped multi-query attention, the KV cache, and SwiGLU untouched, and benchmarked against a naive baseline on a 15M-parameter Llama2-architecture model trained on TinyStories.<br>
-                • Measured <strong>~4× faster inference</strong> and <strong>&gt;10× improvements</strong> in memory traffic, bandwidth utilization, and arithmetic intensity. Tested on ASU's Sol cluster (NVIDIA A100) and locally on an RTX 4060.
+                A hand-written Triton kernel that tiles Q/K/V into SRAM and fuses matmul &rarr; softmax &rarr; matmul into one pass, dropped into a Llama decoder block. Measured <strong>~4&times; faster inference</strong> and <strong>&gt;10&times;</strong> better memory traffic, bandwidth use and arithmetic intensity against a naive baseline.
               </p>
               <div class="project-links">
+                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#faDetails" role="button" aria-expanded="false" aria-controls="faDetails"><i class="icofont-plus-circle"></i> <span class="details-label">Project details</span></a>
                 <a href="https://github.com/anjalikaushik20/FlashAttention-llama" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
                 <a href="https://github.com/anjalikaushik20/FlashAttention-llama/blob/main/CSE_524_Final_Report.pdf" class="btn-link" target="_blank"><i class="icofont-file-pdf"></i> Final Report</a>
                 <a href="https://github.com/anjalikaushik20/FlashAttention-llama/raw/main/CSE524_Project_Group_9.mp4" class="btn-link" target="_blank"><i class="icofont-video-alt"></i> Demo Video</a>
@@ -660,18 +656,38 @@
           </div>
         </div>
 
+        <div class="collapse project-details" id="faDetails">
+          <div class="details-inner">
+
+            <h5 class="detail-heading"><i class="icofont-warning-alt"></i> Attention is memory-bound, not compute-bound</h5>
+            <p class="detail-text">
+              A naive implementation computes the full N&times;N score matrix, writes it out to HBM, reloads it to apply softmax, writes it back, and reloads it once more for the second matmul. On-chip SRAM runs at roughly 19 TB/s against HBM's 1.5 TB/s, so the GPU spends its time waiting on memory rather than computing.
+            </p>
+
+            <h5 class="detail-heading"><i class="icofont-cube"></i> Tiling, fusion and online softmax</h5>
+            <p class="detail-text">
+              FlashAttention tiles Q, K and V into blocks small enough for SRAM and fuses the whole pipeline into one kernel, so intermediates never round-trip through HBM. The catch is that softmax is a reduction over the whole row. The online softmax algorithm solves it by keeping a running max and normalizer per query row and rescaling the accumulated output whenever the running max shifts &mdash; giving a result mathematically identical to standard softmax attention while only ever holding one tile.
+            </p>
+
+            <h5 class="detail-heading"><i class="icofont-code"></i> Dropping it into Llama</h5>
+            <p class="detail-text">
+              Llama's decoder block adds grouped multi-query attention and a KV cache around RMSNorm, RoPE and SwiGLU. This project swaps only the attention sub-block for a <code>@triton.jit</code> kernel that streams over cached K/V one token at a time, leaving everything else untouched, and benchmarks it against a naive baseline on a 15M-parameter Llama2-architecture model trained on TinyStories. Tested on ASU's Sol cluster (NVIDIA A100) and locally on an RTX 4060.
+            </p>
+
+          </div>
+        </div>
+
+
         <div class="row project-row align-items-center">
           <div class="col-lg-7" data-aos="fade-up">
             <div class="icon-box h-100">
               <div class="icon"><i class="icofont-chart-line-alt"></i></div>
               <h4 class="title">Perf-Analyze — Inference Performance Explorer <span class="project-tag">Live demo</span></h4>
               <p class="description">June 2025 <br>
-                • Built a tool that turns raw LLM inference performance sweeps (<code>.xlsx</code> projections from an AI-accelerator vendor) into decisions for two very different audiences, rather than a single table that serves neither.<br>
-                • <strong>Customer / PM view</strong> — a go/no-go signal against user-defined requirements, a ranked throughput bar, a performance frontier scatter (throughput vs. time-to-first-token), and a model × workload profile heatmap.<br>
-                • <strong>Internal engineer view</strong> — throughput distribution, relative metric comparison, scaling efficiency, config sensitivity curves, and a t-SNE cluster map over the sweep space.<br>
-                • Eleven models pre-load at startup and any conforming sweep — including models the app has never seen — renders live on upload with no rebuild and no code changes. Built with Gradio, pandas and Plotly; deployed on Hugging Face Spaces.
+                A tool that turns raw LLM inference performance sweeps into decisions for two audiences at once: a go/no-go signal for customers, and config sensitivity for engineers. Any conforming sweep renders live on upload &mdash; including models the app has never seen.
               </p>
               <div class="project-links">
+                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#paDetails" role="button" aria-expanded="false" aria-controls="paDetails"><i class="icofont-plus-circle"></i> <span class="details-label">Project details</span></a>
                 <a href="https://huggingface.co/spaces/anjali209/Perf-Analyze" class="btn-link" target="_blank"><i class="icofont-external-link"></i> Live Demo</a>
               </div>
             </div>
@@ -681,14 +697,28 @@
               <div class="icon"><i class="icofont-filter"></i></div>
               <h4 class="title">Statistically Representative Benchmark Pruning</h4>
               <p class="description">June 2025 <br>
-                • Reduced three evaluation benchmarks (LiveCodeBench, AA-LCR, MMMU) to small subsets that preserve model rankings, go/no-go decisions and the difficulty distribution of the full set.<br>
-                • Stratified every item into easy/medium/hard by average pass rate, allocated the budget proportionally, then ran spectral clustering within each stratum over sentence-transformer embeddings of the problem text.<br>
-                • Selected the centroid-nearest item in the easy and hard strata, and in the medium stratum the item with the highest <strong>IRT informativeness</strong> (a 2PL-inspired score, since a full fit is infeasible with three models) — because medium items are where model abilities separate most.<br>
-                • Derived target sizes from a stratum-coverage floor and validated them against a sensitivity sweep on ranking preservation (Spearman ρ) and mean absolute error.
+                Cut three evaluation benchmarks (LiveCodeBench, AA-LCR, MMMU) to small subsets that preserve model rankings and difficulty distribution, by stratifying on pass rate and spectrally clustering problem-text embeddings within each stratum.
               </p>
             </div>
           </div>
         </div>
+
+        <div class="collapse project-details" id="paDetails">
+          <div class="details-inner">
+
+            <h5 class="detail-heading"><i class="icofont-users-alt-4"></i> Two audiences, one dataset</h5>
+            <p class="detail-text">
+              The projections normally live in a spreadsheet only performance engineers can read, so a customer-facing PM has to decode column names before anyone can act. The tool serves both sides from the same upload: a <strong>customer view</strong> with a go/no-go signal against user-defined requirements, a ranked throughput bar, a performance frontier scatter of throughput against time-to-first-token, and a model &times; workload heatmap; and an <strong>engineer view</strong> with throughput distribution, relative metric comparison, scaling efficiency, config sensitivity curves and a t-SNE cluster map.
+            </p>
+
+            <h5 class="detail-heading"><i class="icofont-upload-alt"></i> Built as a tool, not a page</h5>
+            <p class="detail-text">
+              Eleven models pre-load at startup, but the file-and-column shape is the only contract &mdash; upload a sweep for a model the app has never seen and it renders live, with no rebuild and no code changes. Built with Gradio, pandas and Plotly, deployed on Hugging Face Spaces.
+            </p>
+
+          </div>
+        </div>
+
 
         <div class="row project-row align-items-center">
           <div class="col-lg-7" data-aos="fade-up">
@@ -696,13 +726,10 @@
               <div class="icon"><i class="icofont-database"></i></div>
               <h4 class="title">OpenArm 2.0 — Robot Data Pipeline &amp; VLA Fine-Tuning</h4>
               <p class="description">July 2025 - August 2025 <br>
-                • An end-to-end pipeline over <code>lerobot/aloha_static_coffee</code> — 50 bimanual teleoperated demonstrations, 55,000 frames at 50 fps, 14-D state/action/effort, four synchronised cameras (two third-person, two wrist-mounted).<br>
-                • <strong>Audit.</strong> Five findings, of which only two justify deleting data — the discipline being to remove data only when the fix is unambiguous and bias-free, and otherwise annotate and defer. The headline measurement: video lags state by <strong>5 frames (100 ms)</strong> in all 50 episodes.<br>
-                • <strong>Labeling.</strong> A three-level schema (episode / segment / frame) with a weak labeler that proposes ~10–11 segments per episode with no human input, so annotators correct proposals instead of drawing boundaries from scratch; inter-annotator agreement measured at tIoU 0.589.<br>
-                • <strong>Curation.</strong> A config-driven filter registry implementing the audit findings one-for-one, producing a valid <code>LeRobotDataset</code> at 79.7% frame retention, with 16 tests over alignment and synthetic corruption.<br>
-                • <strong>Evaluation &amp; fine-tuning.</strong> A three-tier evaluation protocol with a milestone success criterion (the dataset carries no success label, so the protocol has to create one), then <strong>OpenVLA-7B fine-tuned both with LoRA and full-parameter</strong> for a full epoch, split by episode — checkpoints published to the Hugging Face Hub with the action statistics needed to decode the model's bin indices back into joint targets.
+                An end-to-end pipeline over 50 bimanual teleoperated demonstrations: audit the data, design a labeling schema, curate it into a valid <code>LeRobotDataset</code>, design an evaluation protocol, and fine-tune <strong>OpenVLA-7B</strong> both with LoRA and full-parameter. Checkpoints published to the Hugging Face Hub.
               </p>
               <div class="project-links">
+                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#oaDetails" role="button" aria-expanded="false" aria-controls="oaDetails"><i class="icofont-plus-circle"></i> <span class="details-label">Project details</span></a>
                 <a href="https://github.com/anjalikaushik20/OpenArm-2.0" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
                 <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-lora" class="btn-link" target="_blank"><i class="icofont-brand-appstore"></i> LoRA Checkpoint</a>
                 <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-full" class="btn-link" target="_blank"><i class="icofont-brand-appstore"></i> Full Fine-Tune</a>
@@ -744,15 +771,40 @@
           </div>
         </div>
 
+        <div class="collapse project-details" id="oaDetails">
+          <div class="details-inner">
+
+            <h5 class="detail-heading"><i class="icofont-search-document"></i> Audit</h5>
+            <p class="detail-text">
+              Five findings across 50 episodes, of which only two justify deleting data &mdash; the discipline being to remove data only when the fix is unambiguous and bias-free, and otherwise annotate and defer. The headline measurement: video lags state by <strong>5 frames (100 ms)</strong> in every episode.
+            </p>
+
+            <h5 class="detail-heading"><i class="icofont-tags"></i> Labeling</h5>
+            <p class="detail-text">
+              A three-level schema (episode / segment / frame) with a weak labeler proposing around 10 segments per episode with no human input, so annotators correct proposals instead of drawing boundaries from scratch. Inter-annotator agreement measured at tIoU 0.589.
+            </p>
+
+            <h5 class="detail-heading"><i class="icofont-filter"></i> Curation</h5>
+            <p class="detail-text">
+              A config-driven filter registry implementing the audit findings one-for-one, producing a valid <code>LeRobotDataset</code> at 79.7% frame retention, with 16 tests covering alignment and synthetic corruption.
+            </p>
+
+            <h5 class="detail-heading"><i class="icofont-checked"></i> Evaluation and fine-tuning</h5>
+            <p class="detail-text">
+              The dataset carries no success label, so the evaluation protocol has to create one: three tiers, cheapest first, with a milestone success criterion and episode-level held-out splits. OpenVLA-7B was then fine-tuned both with LoRA and full-parameter for a full epoch. Both checkpoints ship with the action statistics needed to decode the model's bin indices back into joint targets &mdash; weights without that file are not a usable policy.
+            </p>
+
+          </div>
+        </div>
+
+
         <div class="row project-row">
           <div class="col-lg-6" data-aos="fade-up">
             <div class="icon-box h-100">
               <div class="icon"><i class="icofont-brain-alt"></i></div>
               <h4 class="title">Mode Collapse in LLM Math Reasoning</h4>
               <p class="description">March 2025 - Present &nbsp;·&nbsp; KDD Group, ASU <br>
-                • Investigating how models trained on synthetic math data lose diversity: built a vLLM-based generation pipeline producing reasoning traces from a base model and from models fine-tuned separately on real and synthetic math data.<br>
-                • Measured <em>style collapse</em> by skeletonizing traces (stripping numbers and variables to leave the reasoning form), embedding the skeletons, clustering them, and computing conditional entropy of style given the question, unique clusters per question, and top-1 cluster mass — so diversity is measured over how a model reasons, not what it answers.<br>
-                • Built a <strong>GRPO</strong> reinforcement-learning training environment (Qwen3-4B) with a reward-logging harness to study how RL training shifts that diversity, alongside output and error-pattern analysis for improving dataset robustness.
+                Measuring how models trained on synthetic math data lose diversity, by skeletonizing reasoning traces to strip numbers and variables, then clustering the remaining reasoning <em>form</em>. Paired with a GRPO training environment on Qwen3-4B to study how RL shifts that diversity.
               </p>
             </div>
           </div>
@@ -761,8 +813,7 @@
               <div class="icon"><i class="icofont-network"></i></div>
               <h4 class="title">Sim-to-Decision: MDN + LLM for Supply Chain Optimization</h4>
               <p class="description">March 2025 - Present &nbsp;·&nbsp; KDD Group, ASU <br>
-                • A simulation-to-decision framework that pairs a learned simulator with an LLM decision maker: a <strong>Mixture Density Network</strong> and an LSTM-based simulator model the stochastic outcome of an action, and the LLM proposes decisions evaluated against that simulated world.<br>
-                • Modular training pipeline across four supply-chain datasets (including an out-of-distribution split), supporting simulator-only, decision-maker-only, or joint training, with zero-shot and sample-efficiency evaluations against RL baselines.
+                Pairs a learned simulator with an LLM decision maker: a Mixture Density Network and LSTM model the stochastic outcome of an action, and the LLM proposes decisions evaluated against that simulated world. Tested across four supply-chain datasets.
               </p>
               <div class="project-links">
                 <a href="https://github.com/anjalikaushik20/sim-dec-mdn-llm" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
@@ -783,9 +834,7 @@
               <div class="icon"><i class="icofont-video-cam"></i></div>
               <h4 class="title">Self-Supervised Dense Point Tracking in Turbulent Videos</h4>
               <p class="description">August 2024 - December 2024 <br>
-                • Developed a benchmark for point tracking in videos with induced atmospheric turbulence, enhancing the DINO-Tracker with RAFT-based optical flow refinement.<br>
-                • Diagnosed robustness gaps in DINO-Tracker, revealing a 32% average-Jaccard drop under moderate turbulence and mapping failure modes in occluded, high-blur frames.<br>
-                • Estimated the strength of turbulence using the trajectories of points in the turbulent videos.
+                A benchmark for point tracking in videos with induced atmospheric turbulence. Enhanced DINO-Tracker with RAFT-based optical flow refinement and diagnosed its robustness gaps &mdash; a 32% average-Jaccard drop under moderate turbulence, with failures concentrated in occluded, high-blur frames.
               </p>
             </div>
           </div>
@@ -804,8 +853,7 @@
               <div class="icon"><i class="icofont-medical-sign"></i></div>
               <h4 class="title">Swin Transformer for Vision Tasks</h4>
               <p class="description">August 2024 - December 2024 <br>
-                • Used Swin Transformer for classification, localization, and segmentation on ChestXRay14, NODE21, and ChexMask datasets to optimize pipelines and improve performance in medical image analysis.<br>
-                • Achieved 72.64% accuracy training a model from scratch and 81.78% accuracy fine-tuning on ImageNet for ChestXRay14 classification.
+                Classification, localization and segmentation on ChestXRay14, NODE21 and ChexMask. Reached 72.64% accuracy training from scratch and 81.78% fine-tuning from ImageNet on ChestXRay14 classification.
               </p>
             </div>
           </div>
@@ -824,8 +872,7 @@
               <div class="icon"><i class="icofont-search-document"></i></div>
               <h4 class="title">Comparative Study of Video Retrieval Methods</h4>
               <p class="description">August 2024 - December 2024 <br>
-                • Implemented dimensionality reduction techniques (PCA, SVD, LDA, K-Means) on ResNet, HOG, HOF, and Color Histogram feature spaces to rank and retrieve videos based on similarity.<br>
-                • Developed centroid-based ranking and label prediction models, achieving improved retrieval accuracy and demonstrating SVD's effectiveness in preserving latent structures.
+                Applied PCA, SVD, LDA and K-Means to ResNet, HOG, HOF and colour-histogram feature spaces to rank and retrieve videos by similarity, with centroid-based ranking showing SVD best preserves latent structure.
               </p>
             </div>
           </div>
@@ -857,8 +904,7 @@
               <div class="icon"><i class="icofont-chart-bar-graph"></i></div>
               <h4 class="title">Metamorphosis Automation</h4>
               <p class="description">Aug 2020 - May 2021 <br>
-                • Developed a deep learning model using ResNet-34 and CNNs to detect car accidents from real-world CCTV surveillance footage with high accuracy.<br>
-                • Built a complete pipeline integrating ML inference, a RESTful API, and Android/web dashboards to deliver real-time accident alerts with geo-tagged evidence.
+                A ResNet-34 model detecting car accidents from real CCTV footage, wired into a pipeline with a REST API and Android/web dashboards that deliver real-time, geo-tagged accident alerts.
               </p>
               <div class="project-links">
                 <a href="https://drive.google.com/drive/folders/135DQtahQ1fiCyypZ8YBUHgmm2JntDLUH?usp=sharing" class="btn-link" target="_blank"><i class="icofont-external-link"></i> Google Colab</a>
@@ -885,10 +931,7 @@
               <div class="icon"><i class="icofont-connection"></i></div>
               <h4 class="title">Edge-Based Face Recognition Pipeline using AWS IoT Greengrass</h4>
               <p class="description">April 2025 - May 2025 <br>
-                • Designed and deployed a distributed face recognition pipeline by integrating AWS IoT Greengrass, MQTT, Lambda, and SQS for low-latency edge processing.<br>
-                • Implemented real-time face detection on simulated IoT edge devices using MTCNN and Python components deployed via custom Greengrass components.<br>
-                • Enabled secure device-to-cloud communication by configuring AWS IoT Core policies, certificates, and MQTT bridges for message exchange.<br>
-                • Triggered cloud-based FaceNet-based face recognition via SQS queues and Lambda functions, maintaining a privacy-preserving and scalable architecture.
+                A distributed face recognition pipeline across AWS IoT Greengrass, MQTT, Lambda and SQS &mdash; MTCNN detection running on simulated edge devices, FaceNet recognition triggered in the cloud, with device-to-cloud traffic secured through IoT Core policies and certificates.
               </p>
             </div>
           </div>
@@ -900,9 +943,7 @@
               <div class="icon"><i class="icofont-server"></i></div>
               <h4 class="title">Serverless Face Recognition Pipeline with AWS Lambda & ECR</h4>
               <p class="description">March 2025 - April 2025 <br>
-                • Developed a face recognition service using AWS Lambda, Docker, and Elastic Container Registry (ECR) to enable serverless ML inference on streaming video frames.<br>
-                • Built and containerized custom Lambda functions for face detection (MTCNN) and recognition (FaceNet) with PyTorch models, deployed via ECR.<br>
-                • Integrated AWS SQS for decoupled communication between detection and recognition stages, ensuring scalability and low latency.
+                Serverless ML inference on streaming video frames: containerized Lambda functions for MTCNN detection and FaceNet recognition deployed via ECR, decoupled by SQS between the two stages.
               </p>
             </div>
           </div>
@@ -914,10 +955,7 @@
               <div class="icon"><i class="icofont-cloud-upload"></i></div>
               <h4 class="title">Cloud-Based Face Recognition System Architecture and Optimization</h4>
               <p class="description">February 2025 - March 2025 <br>
-                • Designed a scalable cloud-based face recognition system on AWS using S3, SQS, and dynamic EC2 instances for efficient image processing.<br>
-                • Built a responsive Python web tier to handle HTTP requests, manage cloud storage, and coordinate communication between the UI and processing layer.<br>
-                • Engineered the application tier for deep learning inference with PyTorch, processing images from cloud storage and returning results via asynchronous message queues.<br>
-                • Developed an auto-scaling controller to dynamically provision resources, optimizing costs and ensuring system responsiveness with zero idle instances.
+                A scalable face recognition system on AWS using S3, SQS and dynamic EC2 instances, with a Python web tier, a PyTorch inference tier, and an auto-scaling controller that provisions on demand and holds zero idle instances.
               </p>
             </div>
           </div>
@@ -934,14 +972,11 @@
               <div class="icon"><i class="icofont-share"></i></div>
               <h4 class="title">mShare</h4>
               <p class="description">August 2020 <br>
-                • Developed and published a file-sharing mobile application on the Google Play Store.<br>
-                • Enabled high-speed offline sharing via hotspot and QR code with support for large files including photos videos, apps, and folders.<br>
-                • Implemented advanced features such as pause/resume transfers, multi-device sharing, and automatic reconnection on network changes.<br>
-                • Designed a lightweight, speed-optimized UI for reliable performance on low-end Android devices.<br>
-                • Integrated network speed measurement and dynamic connection switching to enhance user experience.<br>
-                • <a href="https://github.com/anjalikaushik20/mShare" class="btn-link" target="_blank">
-                  <i class="icofont-github"></i> GitHub Repository </a>
+                A file-sharing app published on the Google Play Store: high-speed offline transfer over hotspot and QR code, with pause/resume, multi-device sharing and automatic reconnection on network changes, tuned to stay fast on low-end Android devices.
               </p>
+              <div class="project-links">
+                <a href="https://github.com/anjalikaushik20/mShare" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
+              </div>
             </div>
           </div>
           <div class="col-lg-4" data-aos="fade-up">
@@ -979,14 +1014,12 @@
               <div class="icon"><i class="icofont-earth"></i></div>
               <h4 class="title">COVFeed</h4>
               <p class="description">Jun 2020 <br>
-                • Built a mobile application using the Flutter framework to serve as a semi-news platform for healthcare professionals. <br>
-                • Designed for doctors, nurses, and medical staff to share real-time regional health updates during the COVID-19 pandemic. <br>
-                •	Developed in a team of two as part of the International Flutter Hackathon – Hack’20. <br>
-                • <a href="https://github.com/dhy3y/DartSmart" class="btn-link" target="_blank">
-                  <i class="icofont-github"></i> GitHub Repository </a>
-                • <a href="https://www.youtube.com/watch?v=wHLDO3sCh-Q" class="btn-link" target="_blank">
-                  <i class="icofont-youtube"></i> YouTube Video </a>
+                A Flutter app built in a team of two for the International Flutter Hackathon &mdash; a semi-news platform where doctors, nurses and medical staff shared real-time regional health updates during the COVID-19 pandemic.
               </p>
+              <div class="project-links">
+                <a href="https://github.com/dhy3y/DartSmart" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
+                <a href="https://www.youtube.com/watch?v=wHLDO3sCh-Q" class="btn-link" target="_blank"><i class="icofont-youtube"></i> Demo Video</a>
+              </div>
             </div>
           </div>
           <div class="col-lg-4" data-aos="fade-up">
