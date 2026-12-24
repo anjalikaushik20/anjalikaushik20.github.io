@@ -1,1182 +1,322 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Anjali Kaushik</title>
-  <meta content="Anjali Kaushik — CS master's student at Arizona State University working on robot learning, assembly planning and LLM inference systems." name="description">
-  <meta content="Anjali Kaushik, robot learning, assembly planning, reinforcement learning, FlashAttention, Triton, LLM inference, vision-language-action, Arizona State University" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <link rel="icon" href="assets/images/logo.png" type="image/icon type">
-
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
-  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio - v1.5.1
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anjali Kaushik | Robot Learning and ML Systems</title>
+  <meta name="description" content="Anjali Kaushik is a computer science master's student at Arizona State University working on robot learning, dual-arm assembly and efficient LLM inference.">
+  <link rel="canonical" href="https://anjalikaushik20.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anjali Kaushik | Robot Learning and ML Systems">
+  <meta property="og:description" content="Robot learning, dual-arm assembly and efficient LLM inference. Master's student at Arizona State University.">
+  <meta property="og:url" content="https://anjalikaushik20.github.io/">
+  <meta property="og:image" content="https://anjalikaushik20.github.io/assets/images/Projects/assembly/burr-puzzle.jpg">
+  <link rel="icon" href="assets/images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="assets/images/AnjaliKaushik.jpg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Anjali Kaushik</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://twitter.com/StaardustMade" class="twitter" target="_blank"><i class="bx bxl-twitter"></i></a>
-          <!-- <a href="https://scribbled-stories.blogspot.com/" class="blogger" target="_blank"><i
-              class="bx bxl-blogger"></i></a> -->
-          <!--<a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>-->
-          <a href="https://github.com/anjalikaushik20" class="github" target="_blank"><i class="bx bxl-github"></i></a>
-          <a href="https://www.linkedin.com/in/anjali-kaushik-87312a17b/" class="linkedin" target="_blank"><i
-              class="bx bxl-linkedin"></i></a>
-          <a href="https://scholar.google.com/citations?user=gRQFIEgAAAAJ" class="google-scholar" target="_blank"><i
-              class="bx bxs-graduation"></i></a>
-          <a href="https://huggingface.co/anjali209" class="huggingface" target="_blank" title="Hugging Face"><i
-              class="bx bx-cube"></i></a>
-        </div>
-      </div>
-
-      <nav class="nav-menu">
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="#home">Anjali Kaushik</a>
+      <nav aria-label="Main">
         <ul>
-          <li class="active"><a href="#hero"> <i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <!-- <li><a href="#skills"><i class="bx bx-file-blank"></i> <span>Skill set</span></a></li> -->
-          <li><a href="#resume"><i class="bx bx-server"></i> Experience</a></li>
-          <li><a href="#publications"><i class="bx bx-book-content"></i> Publications</a></li>
-          <li><a href="#services"><i class="bx bx-server"></i> Projects</a></li>
-          <!-- <li><a href="#portfolio"><i class="bx bx-book-content"></i> Portfolio</a></li> -->
-          <li><a href="#contact"><i class="bx bx-envelope"></i> Contact</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </nav><!-- .nav-menu -->
-      <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
-
+      </nav>
     </div>
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-<section id="hero" class="d-flex flex-column justify-content-start align-items-center">
-    <div class="hero-container" data-aos="fade-in" style="padding-top: 95px;">
-      <h1>Anjali Kaushik</h1>
-      <p>I'm <span class="typed" data-typed-items="a Robot Learning Researcher, an ML Engineer, a Systems Tinkerer"></span></p>
-    </div>
-</section><!-- End Hero -->
+  </header>
 
   <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div>
+          <h1>Anjali Kaushik</h1>
+          <p class="role">I work on robot learning and on making large models run faster.</p>
+          <p>I'm a computer science master's student at Arizona State University, graduating in January 2027. My thesis at RISE Labs, advised by Dr. Wenlong Zhang, is about two robot arms assembling interlocking parts, with a large language model writing the robot programs.</p>
+          <p>Before graduate school I spent two years at Shell as an analytics engineer.</p>
+          <div class="links">
+            <a class="btn" href="Resume/Resume_Anjali_Kaushik_Research_Engineer.pdf">Resume (PDF)</a>
+            <a href="https://github.com/anjalikaushik20">GitHub</a>
+            <a href="https://www.linkedin.com/in/anjali-kaushik-87312a17b/">LinkedIn</a>
+            <a href="https://scholar.google.com/citations?user=gRQFIEgAAAAJ">Google Scholar</a>
+            <a href="https://huggingface.co/anjali209">Hugging Face</a>
+          </div>
+        </div>
+        <img src="assets/images/Potrait.jpg" alt="Portrait of Anjali Kaushik" width="981" height="1102">
+      </div>
+    </section>
 
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>About</h2>
+    <section id="research">
+      <div class="wrap">
+        <h2>Current research</h2>
+        <div class="feature">
+          <div>
+            <span class="tag">Master's thesis, in progress</span>
+            <h3>Dual-arm assembly with LLM-written robot programs</h3>
+            <p class="meta">RISE Labs, ASU. January 2025 to present</p>
+            <p>A six-piece burr puzzle is hard for robots: the parts interlock tightly, the order matters, and one arm often has to hold a piece while the other slides the next one in.</p>
+            <p>In this work a large language model writes the control programs for two robot arms and improves them using feedback from a physics simulator. The same approach also assembles other structures, shown below.</p>
+            <p>Early results from this project were presented at the Southwest Robotics Symposium in November 2025. The current work is unpublished, so this is an overview only.</p>
+          </div>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/burr-puzzle.mp4" poster="assets/images/Projects/assembly/burr-puzzle.jpg" muted loop playsinline preload="none" aria-label="Two robot arms assembling a six-piece burr puzzle"></video>
+            <figcaption>Two simulated arms assembling the six-piece burr puzzle, sped up.</figcaption>
+          </figure>
         </div>
 
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/images/Potrait.jpg" class="img-fluid rounded shadow" alt="Anjali Kaushik">
+        <h3 class="subhead">Other assemblies</h3>
+        <p class="meta">Completed runs in simulation, sped up.</p>
+        <div class="gallery">
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/cross.mp4" poster="assets/images/Projects/assembly/cross.jpg" muted loop playsinline preload="none" aria-label="Cross assembly"></video>
+            <figcaption>Cross</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/arch.mp4" poster="assets/images/Projects/assembly/arch.jpg" muted loop playsinline preload="none" aria-label="Arch assembly"></video>
+            <figcaption>Arch</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/bridge.mp4" poster="assets/images/Projects/assembly/bridge.jpg" muted loop playsinline preload="none" aria-label="Bridge assembly"></video>
+            <figcaption>Bridge</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/four-piece-burr.mp4" poster="assets/images/Projects/assembly/four-piece-burr.jpg" muted loop playsinline preload="none" aria-label="Four-piece burr assembly"></video>
+            <figcaption>Four-piece burr</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/t-tower.mp4" poster="assets/images/Projects/assembly/t-tower.jpg" muted loop playsinline preload="none" aria-label="T-shaped tower assembly"></video>
+            <figcaption>T-shaped tower</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/peg-board.mp4" poster="assets/images/Projects/assembly/peg-board.jpg" muted loop playsinline preload="none" aria-label="Peg board assembly"></video>
+            <figcaption>Peg board</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/dowel-frame.mp4" poster="assets/images/Projects/assembly/dowel-frame.jpg" muted loop playsinline preload="none" aria-label="Dowel in a frame assembly"></video>
+            <figcaption>Dowel in a frame</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/l-corner.mp4" poster="assets/images/Projects/assembly/l-corner.jpg" muted loop playsinline preload="none" aria-label="Corner joint assembly"></video>
+            <figcaption>Corner joint</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/t-slot-slide.mp4" poster="assets/images/Projects/assembly/t-slot-slide.jpg" muted loop playsinline preload="none" aria-label="T-slot slide assembly"></video>
+            <figcaption>T-slot slide</figcaption>
+          </figure>
+          <figure class="clip">
+            <video src="assets/images/Projects/assembly/axle-cradle.mp4" poster="assets/images/Projects/assembly/axle-cradle.jpg" muted loop playsinline preload="none" aria-label="Axle in a cradle assembly"></video>
+            <figcaption>Axle in a cradle</figcaption>
+          </figure>
+        </div>
+
+        <div class="second">
+          <span class="tag">In progress</span>
+          <h3>Language models as policy optimizers</h3>
+          <p style="margin-top:12px">A study of how well large language models can improve control policies on reinforcement learning tasks. This work is unpublished, and details will follow once it is out.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <div class="wrap">
+        <h2>Publications and patent</h2>
+        <div class="pubs">
+          <div>
+            <article class="pub">
+              <h3>DELTA: Variational Disentangled Learning for Privacy-Preserving Data Reprogramming</h3>
+              <p class="meta">Arun Vignesh Malarkkan, Haoyue Bai, <strong>Anjali Kaushik</strong>, Yanjie Fu. ICDM 2025</p>
+              <p>A two-phase framework that transforms features so they stay useful for prediction while leaking less sensitive information. It combines reinforcement learning with a disentangled variational autoencoder and was tested on eight real-world datasets.</p>
+              <a href="https://arxiv.org/abs/2509.00693">Paper on arXiv</a>
+            </article>
+            <article class="pub">
+              <h3>Advanced Deepfake Detection Using Inception-ResNet-v2</h3>
+              <p class="meta"><strong>Anjali Kaushik</strong>, Dhyey Nilesh Doshi, Sandip Mal, Lokesh Malviya. ICCIS 2023</p>
+              <p>A video deepfake detector that pairs MTCNN face extraction with Inception-ResNet-v2, reaching 91.41% accuracy on the DFDC dataset.</p>
+              <a href="https://link.springer.com/chapter/10.1007/978-981-97-2053-8_11">Paper</a> &nbsp; <a href="https://github.com/anjalikaushik20/DF-Scan-Website">Code</a>
+            </article>
+            <article class="pub">
+              <h3>MITRA: Marine Inspection Tool for Rating and Assessment</h3>
+              <p class="meta">Patent pending. Shell, filed 2024</p>
+              <p>Deep learning on high-resolution engine images for lubricant monitoring, with 90% classification accuracy. Shell LubeMonitor, the service it supports, helps more than 500 ships a day catch engine problems early.</p>
+            </article>
           </div>
-          
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Robot Learning & Machine Learning Researcher</h3>
-            <p class="font-italic">
-              Computer Science master's student working on assembly planning for dual-arm robots, and on making large models train and run faster.
-            </p>
-            
-            <div class="row about-text">
-              <div class="col-lg-12">
-                <p>
-                  My thesis at <strong>RISE Labs</strong> (advised by Dr. Wenlong Zhang) plans robotic assembly sequences for a 6-piece burr puzzle on a dual-arm ABB YuMi &mdash; a problem that is non-monotone with zero clearance at insertion, so it breaks the assumptions most pick-and-place planners rest on. At ASU's <strong>Knowledge Discovery &amp; Data Mining group</strong> I worked on mode collapse in LLM reasoning and simulation-to-decision frameworks, and co-authored <strong>DELTA</strong> (ICDM 2025).
-                </p>
-                <p>
-                  I like problems where the geometry, the learning and the systems all have to be right at once. Before graduate school I spent two years at <strong>Shell</strong> as an Analytics Engineer.
-                </p>
-              </div>
-            </div>
-
-              <!-- Education Section -->
-              <div class="row mt-4">
-                <!-- ASU Education Column -->
-                <div class="col-md-6 mb-3">
-                  <div class="info-box">
-                    <h6 class="info-title"><i class="icofont-university mr-2"></i>Arizona State University</h6>
-                    <div class="education-item">
-                      <div class="degree">
-                        <i class="icofont-graduate"></i> Master of Computer Science
-                      </div>
-                      <div class="education-details">
-                        <div class="edu-info"><i class="icofont-calendar"></i> Aug 2024 - May 2026 (expected)</div>
-                        <div class="edu-info"><i class="icofont-chart-line"></i> CGPA: 3.72/4</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                
-                <!-- VIT Education Column -->
-                <div class="col-md-6 mb-3">
-                  <div class="info-box">
-                    <h6 class="info-title"><i class="icofont-university mr-2"></i>VIT Bhopal University</h6>
-                    <div class="education-item">
-                      <div class="degree">
-                        <i class="icofont-graduate"></i> B.Tech in Computer Science
-                      </div>
-                      <div class="education-details">
-                        <div class="edu-info"><i class="icofont-calendar"></i> Jul 2018 - May 2022</div>
-                        <div class="edu-info"><i class="icofont-chart-line"></i> CGPA: 8.99/10</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-          </div>
-          <!-- Technical Expertise Section (Full Width) -->
-          <div class="row mt-3">
-            <div class="col-12">
-              <div class="info-box technical-expertise">
-                <h5 class="info-title"><i class="icofont-gears mr-2"></i>Technical Expertise</h5>
-                <div class="row">
-                  <div class="col-md-3">
-                    <div class="skill-category">
-                      <h6 class="skill-title"><i class="icofont-brain-alt"></i> Research Areas</h6>
-                      <div class="skill-tags">
-                        <span class="skill-tag">Reinforcement Learning</span>
-                        <span class="skill-tag">Assembly Planning</span>
-                        <span class="skill-tag">Robot Learning</span>
-                        <span class="skill-tag">Large Language Models</span>
-                        <span class="skill-tag">Deep Learning</span>
-                        <span class="skill-tag">Computer Vision</span>
-                        <span class="skill-tag">Sim-to-Real Transfer</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-3">
-                    <div class="skill-category">
-                      <h6 class="skill-title"><i class="icofont-code"></i> Languages</h6>
-                      <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">C++</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">RAPID</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-3">
-                    <div class="skill-category">
-                      <h6 class="skill-title"><i class="icofont-robot"></i> Robotics &amp; Simulation</h6>
-                      <div class="skill-tags">
-                        <span class="skill-tag">MuJoCo</span>
-                        <span class="skill-tag">ROS / ROS 2</span>
-                        <span class="skill-tag">RobotStudio</span>
-                        <span class="skill-tag">robosuite</span>
-                        <span class="skill-tag">LeRobot</span>
-                        <span class="skill-tag">trimesh</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-3">
-                    <div class="skill-category">
-                      <h6 class="skill-title"><i class="icofont-cloud"></i> ML Systems &amp; Cloud</h6>
-                      <div class="skill-tags">
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">Triton</span>
-                        <span class="skill-tag">FlashAttention</span>
-                        <span class="skill-tag">vLLM</span>
-                        <span class="skill-tag">TRL / GRPO</span>
-                        <span class="skill-tag">Nsight</span>
-                        <span class="skill-tag">AWS</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">Linux</span>
-                        <span class="skill-tag">Git</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div>
+            <figure class="photo">
+              <img src="assets/images/Publications/icdm_delta_talk.jpeg" alt="Anjali Kaushik presenting DELTA at ICDM 2025" loading="lazy" width="1280" height="960">
+              <figcaption>Presenting DELTA at ICDM 2025.</figcaption>
+            </figure>
+            <figure class="photo">
+              <img src="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" alt="Anjali Kaushik beside a research poster at the Southwest Robotics Symposium" loading="lazy" width="800" height="800">
+              <figcaption>Poster with Max Gao at the Southwest Robotics Symposium, November 2025.</figcaption>
+            </figure>
           </div>
         </div>
       </div>
-    </section><!-- End About Section -->
+    </section>
 
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
+    <section id="projects">
+      <div class="wrap">
+        <h2>Selected projects</h2>
 
-        <div class="section-title">
-          <h2>Experience</h2>
-        </div>
-        <!-- <h5 class="resume-item"><a href="Resume.pdf" download="true">Download Resume!</a></h5> -->
-        <div class="row">
-          <!-- Research Experience Column -->
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Research Experience</h3>
-            
-            <div class="resume-item">
-              <h4>Graduate Research Assistant &mdash; Thesis</h4>
-              <h5>RISE Labs, Arizona State University</h5>
-              <h5>January 2025 - Present</h5>
-              <p><em>Tempe, AZ, USA &nbsp;·&nbsp; Advised by Dr. Wenlong Zhang</em></p>
-              <ul>
-                <li>Building an assembly planning pipeline for multi-stage interlocking assembly, using a 6-piece burr puzzle as a proxy for parts that are non-monotone to assemble and have zero clearance at insertion.</li>
-                <li>Introduced a vertex-based action space that defines moves as corner-to-corner alignments, restricted by swept-volume collision checks and bottom-support constraints that model one-gripper, two-gripper and unlimited-support budgets.</li>
-                <li>Designed a value approximation heuristic with pruned n-step lookahead and greedy rollout, applied assembly-by-disassembly to cut the search space, and validated the resulting pick-and-place sequence in ABB RobotStudio with RAPID motion programming before transferring it to the physical ABB IRB 14000 YuMi.</li>
-                <li>Presented initial results as <em>Dynamic Programming in Cooperative Autonomous Assembly</em> (with Max Gao) at the Southwest Robotics Symposium, November 2025. Now extending the framework toward full sim-to-real bimanual manipulation with robot dynamics and camera-based perception.</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://github.com/anjalikaushik20/Robotic-Assembly" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-              </div>
+        <article class="project">
+          <div>
+            <h3>FlashAttention for Llama inference</h3>
+            <p class="meta">Triton, CUDA. January to May 2025, with Pratyush Kerhalkar</p>
+            <p>A hand-written Triton kernel that computes attention tile by tile in fast on-chip memory, placed inside a Llama decoder block. It ran about 4&times; faster than a naive baseline and cut memory traffic by more than 10&times;.</p>
+            <div class="links">
+              <a href="https://github.com/anjalikaushik20/FlashAttention-llama">Code</a>
+              <a href="https://github.com/anjalikaushik20/FlashAttention-llama/blob/main/CSE_524_Final_Report.pdf">Report</a>
+              <a href="https://github.com/anjalikaushik20/FlashAttention-llama/raw/main/CSE524_Project_Group_9.mp4">Video</a>
             </div>
-
-            <div class="resume-item">
-              <h4>Graduate Research Assistant</h4>
-              <h5>Knowledge Discovery & Data Mining Group, Arizona State University</h5>
-              <h5>March 2025 - June 2026</h5>
-              <p><em>Tempe, AZ, USA</em></p>
-              <ul>
-                <li>Investigated mode collapse in LLM math reasoning: built a synthetic-data generation pipeline with vLLM and a GRPO training environment (Qwen3-4B), analysing output diversity, reasoning trajectories and error patterns to improve dataset quality and model robustness.</li>
-                <li>Developed a simulation-to-decision framework for supply chain optimization, integrating a Mixture Density Network, an LSTM-based simulator, and an LLM decision maker.</li>
-                <li>Co-authored DELTA, a two-phase variational disentangled learning framework for privacy-preserving data reprogramming that combines reinforcement learning with a disentangled VAE &mdash; accepted at ICDM 2025.</li>
-              </ul>
-            </div>
-            
+            <details>
+              <summary>How it works</summary>
+              <h4>Attention waits on memory, not arithmetic</h4>
+              <p>A naive implementation writes the full N&times;N score matrix to HBM, reads it back for the softmax, writes it again, and reads it once more for the second matrix product. The GPU spends most of that time waiting.</p>
+              <img src="assets/images/Projects/flashattention/roofline_model.png" alt="Roofline plot comparing standard and flash attention" loading="lazy">
+              <h4>Tiling with an online softmax</h4>
+              <p>FlashAttention splits Q, K and V into blocks that fit in SRAM and fuses the whole pipeline into one kernel. Softmax normally needs the full row, so the kernel keeps a running maximum and normalizer and rescales as it goes. The result is mathematically identical to standard attention.</p>
+              <h4>Inside Llama</h4>
+              <p>Only the attention block changes. Grouped-query attention, the KV cache, RMSNorm, RoPE and SwiGLU stay as they were. Benchmarks used a 15M-parameter Llama 2 style model on an NVIDIA A100 and an RTX 4060.</p>
+            </details>
           </div>
-          
-          <!-- Industry Experience Column -->
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Industry Experience</h3>
-            
-            <div class="resume-item">
-              <h4>Associate Analytics Engineer</h4>
-              <h5>Shell Private Limited Company</h5>
-              <h5>Aug 2022 - Aug 2024</h5>
-              <p><em>Bangalore, Karnataka, India</em></p>
-              <ul>
-                <li>Worked on large complex financial data using Alteryx and SQL databases to automate workflows which resulted in 40% reduction in the workload of the team. Built an interactive dashboard to provide a holistic view of the finances.</li>
-                <li>Collaborated with a global team on a deep learning-based image analysis project for lube monitoring. It involved developing a python-based model for ROI detection and classification. Worked with Linux clusters to enhance workflow efficiency.</li>
-                <li>Automated geo-mechanical experiments with python which lead to a drastic reduction in the time to generate reports by 50% per lab technician.</li>
-                <li>Developed a process automation framework for business-critical deployments for disaster recovery involving more than 1000 applications. This led to a reduction in the workload of 3 business days per team member.</li>
-                <li>Developed an interactive dashboard to track 150+ business continuity services, including disaster recovery and enterprise recovery for business-critical applications.</li>
-                <li>Collaborated with 20+ application owners, stakeholders, and vendors to ensure the seamless execution of the disaster recovery process being a disaster recovery focal point.</li>
-              </ul>
+          <div class="thumb"><img src="assets/images/Projects/flashattention/time_ms_comparison.png" alt="Bar charts of inference time for flash and standard attention" loading="lazy"></div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>OpenArm 2.0: robot data pipeline and VLA fine-tuning</h3>
+            <p class="meta">LeRobot, OpenVLA, PyTorch. July to August 2026</p>
+            <p>An end-to-end pipeline over 50 two-arm teleoperated demonstrations: audit the data, design labels, curate a valid LeRobot dataset, plan the evaluation, and fine-tune OpenVLA-7B with both LoRA and full-parameter training.</p>
+            <div class="links">
+              <a href="https://github.com/anjalikaushik20/OpenArm-2.0">Code</a>
+              <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-lora">LoRA model</a>
+              <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-full">Full fine-tune</a>
             </div>
+            <details>
+              <summary>What the pipeline does</summary>
+              <h4>Audit</h4>
+              <p>Five findings across 50 episodes, only two of which justified removing data. The main one: video lags the robot state by 5 frames (100 ms) in every episode.</p>
+              <img src="assets/images/Projects/openarm/video_state_lag.png" alt="Plot of the lag between video and robot state" loading="lazy">
+              <h4>Labeling and curation</h4>
+              <p>A weak labeler proposes about 10 segments per episode, so annotators correct suggestions instead of starting from nothing. Config-driven filters then keep 79.7% of frames, with 16 tests covering alignment and corrupted input.</p>
+              <h4>Evaluation and fine-tuning</h4>
+              <p>The dataset has no success label, so the evaluation plan defines one from task milestones and holds out whole episodes. Both published models include the action statistics needed to turn model outputs back into joint targets.</p>
+            </details>
           </div>
-        </div>
+          <div class="thumb"><img src="assets/images/Projects/openarm/ep000_contact_sheet.png" alt="Camera frames from one coffee-making demonstration" loading="lazy"></div>
+        </article>
 
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Publications Section ======= -->
-    <section id="publications" class="publications section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Publications</h2>
-          <p>My recent research publications in peer-reviewed conferences and journals.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="publication-item" data-aos="fade-up">
-              <div class="row align-items-center">
-                <div class="col-lg-8">
-                  <h4>DELTA: Variational Disentangled Learning for Privacy-Preserving Data Reprogramming</h4>
-                  <p class="conference-info">
-                    <i class="icofont-certificate"></i> ICDM - International Conference on Data Mining, 2025
-                  </p>
-                  <p class="authors-line">Arun Vignesh Malarkkan, Haoyue Bai, <strong>Anjali Kaushik</strong>, Yanjie Fu</p>
-                  <p>A two-phase variational learning framework for privacy-preserving feature transformation, combining reinforcement learning with a disentangled VAE. Demonstrated robust performance across eight real-world datasets, improving downstream task utility while reducing sensitive attribute leakage.</p>
-                  <div class="publication-links">
-                    <a href="https://anonymous.4open.science/r/DELTA-PGFT/README.md" target="_blank" class="btn-link">
-                      <i class="icofont-paper"></i> Code Repository
-                    </a>
-                  </div>
-                </div>
-                <div class="col-lg-4">
-                  <div class="img-container">
-                    <a href="assets/images/Publications/icdm_delta_talk.jpeg" data-gall="portfolioGallery" class="venobox" title="Presenting DELTA at ICDM 2025">
-                      <img src="assets/images/Publications/icdm_delta_talk.jpeg" class="img-fluid rounded shadow" alt="Presenting DELTA at ICDM 2025">
-                    </a>
-                  </div>
-                  <p class="media-caption">Presenting DELTA at ICDM 2025.</p>
-                </div>
-              </div>
-            </div>
+        <article class="project">
+          <div>
+            <h3>Perf-Analyze: inference performance explorer</h3>
+            <p class="meta">Gradio, pandas, Plotly. June 2026</p>
+            <p>A web tool that turns raw LLM inference benchmarks into decisions. Customers see a clear go or no-go against their requirements; engineers see scaling and configuration sensitivity. New benchmark files render on upload, including models the app has never seen.</p>
+            <div class="links"><a href="https://huggingface.co/spaces/anjali209/Perf-Analyze">Live demo</a></div>
           </div>
-
-          <div class="col-lg-12">
-            <div class="publication-item" data-aos="fade-up" data-aos-delay="100">
-              <h4>Advanced Deepfake Detection Using Inception-ResNet-v2</h4>
-              <p class="conference-info">
-                <i class="icofont-certificate"></i> International Conference on Communication and Intelligent Systems, 2023
-              </p>
-              <p class="authors-line"><strong>Anjali Kaushik</strong>, Dhyey Nilesh Doshi, Sandip Mal, Lokesh Malviya</p>
-              <p>A deepfake detection pipeline combining MTCNN-based face extraction with Inception-ResNet-v2 and custom dense layers in a sequential model, reaching 91.41% accuracy on the DFDC dataset with an interactive GUI.</p>
-              <div class="publication-links">
-                <a href="https://link.springer.com/chapter/10.1007/978-981-97-2053-8_11" target="_blank" class="btn-link">
-                  <i class="icofont-paper"></i> Paper
-                </a>
-              </div>
-            </div>
+          <div>
+            <h3>Representative benchmark pruning</h3>
+            <p class="meta">June 2026</p>
+            <p>Cut three LLM benchmarks (LiveCodeBench, AA-LCR, MMMU) to small subsets that keep model rankings and difficulty intact, using pass-rate strata and clustered text embeddings.</p>
           </div>
-        </div>
+        </article>
 
-      </div>
-    </section><!-- End Publications Section -->
-
-    <!-- ======= Patents Section ======= -->
-    <section id="patents" class="patents">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Patents</h2>
-          <p>Intellectual property from my research and development work.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-12">
-            <div class="patent-item" data-aos="fade-up">
-              <h4>MITRA: Marine Inspection Tool for Rating and Assessment</h4>
-              <p class="patent-info">
-                <i class="icofont-certificate"></i> Shell PLC | Filed: 2024
-              </p>
-              <p class="patent-description">
-                An innovative solution in lube monitoring that uses deep learning for image classification with 90% accuracy. 
-                The project - Shell LubeMonitor leverages deep-learning, high-resolution image analysis and a vast engine data archive to provide granular insights and early warnings. 
-                It is already helping over 500 ships daily stay ahead of performance issues.
-              </p>
-              <p class="patent-status">
-                <span class="status-badge pending">Patent Pending</span>
-              </p>
-            </div>
+        <article class="project">
+          <div>
+            <h3>Point tracking in turbulent video</h3>
+            <p class="meta">DINO-Tracker, RAFT. August to December 2024</p>
+            <p>A benchmark for tracking points through simulated atmospheric turbulence, plus a DINO-Tracker variant refined with RAFT optical flow. It showed a 32% drop in average Jaccard under moderate turbulence, mostly in occluded and blurry frames.</p>
           </div>
-        </div>
+          <figure class="clip thumb">
+            <video src="assets/images/Projects/dinotracker/turb_bmx_trees.mp4" muted loop playsinline preload="metadata" aria-label="Tracked points on a BMX rider in turbulent video"></video>
+          </figure>
+        </article>
 
-      </div>
-    </section><!-- End Patents Section -->
-    
-    <!-- ======= Services Section ======= -->
-    <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Projects</h2>
-        </div>
-
-        <!-- Robot Learning & Assembly Planning -->
-        <div class="category-header" data-aos="fade-up">
-          <h3 class="category-title">Robot Learning &amp; Assembly Planning</h3>
-        </div>
-
-        <div class="row project-row align-items-center">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-robot"></i></div>
-              <h4 class="title">Assembly Planning with the Burr Puzzle <span class="project-tag">Thesis</span></h4>
-              <p class="description">January 2025 - Present &nbsp;·&nbsp; RISE Labs, ASU <br>
-                A 6-piece burr puzzle is a hard assembly instance: it is <em>non-monotone</em> and its clearances are <em>zero</em> at insertion. This thesis plans a full assembly sequence for a dual-arm ABB YuMi using a corner-to-corner action space and a pruned-lookahead search that plans the disassembly and reverses it, validated in ABB RobotStudio and transferred to the physical robot.
-              </p>
-              <div class="project-links">
-                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#burrDetails" role="button" aria-expanded="false" aria-controls="burrDetails">
-                  <i class="icofont-plus-circle"></i> <span class="details-label">Project details</span>
-                </a>
-                <a href="https://github.com/anjalikaushik20/Robotic-Assembly" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="burr-puzzle-container">
-              <div class="row">
-                <div class="col-6">
-                  <div class="img-container burr-puzzle-gif mb-3">
-                    <a href="assets/images/Projects/burrpuzzle/animation_one_arm.gif" data-gall="portfolioGallery" class="venobox" title="Assembly with a one-arm support budget">
-                      <img src="assets/images/Projects/burrpuzzle/animation_one_arm.gif" class="img-fluid rounded shadow" alt="One-arm burr puzzle assembly">
-                    </a>
-                  </div>
-                </div>
-                <div class="col-6">
-                  <div class="img-container burr-puzzle-gif mb-3">
-                    <a href="assets/images/Projects/burrpuzzle/animation_two_arms.gif" data-gall="portfolioGallery" class="venobox" title="Assembly with a two-arm support budget">
-                      <img src="assets/images/Projects/burrpuzzle/animation_two_arms.gif" class="img-fluid rounded shadow" alt="Two-arm burr puzzle assembly">
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <p class="media-caption">Planned assembly under a one-arm (left) and two-arm (right) support budget.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="collapse project-details" id="burrDetails">
-          <div class="details-inner">
-
-            <h5 class="detail-heading"><i class="icofont-cube"></i> The action space</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  For each piece the planner extracts vertices where three mutually orthogonal edges meet, and an action translates the moving piece linearly until a chosen pair of corners coincides &mdash; a discrete, geometry-derived action space rather than a sampled one. Feasibility is decided by interpolating along the translation and collision-checking against every other active piece, plus a bottom-support test and an arm budget that models one gripper, two grippers, or unlimited support.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/burrpuzzle/vertex_to_vertex.png" data-gall="portfolioGallery" class="venobox" title="The corner-to-corner action">
-                    <img src="assets/images/Projects/burrpuzzle/vertex_to_vertex.png" class="img-fluid rounded shadow" alt="Corner-to-corner action space">
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-search-2"></i> The search</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  From each state the branch tree is pruned at every level, expanded for an n-step lookahead, and each surviving branch finished with a truncated greedy rollout; the move with the best cumulative score is committed. Accepting short-term sub-optimal moves this way is what rescues the goal-distance heuristic from the interlocking structure that traps a purely greedy planner.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="row">
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/search_strategy.png" data-gall="portfolioGallery" class="venobox" title="Pruned lookahead with greedy rollout">
-                        <img src="assets/images/Projects/burrpuzzle/search_strategy.png" class="img-fluid rounded shadow" alt="Pruned lookahead and greedy rollout">
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/motion.png" data-gall="portfolioGallery" class="venobox" title="One stage: candidate translations, the feasibility check, and the committed state">
-                        <img src="assets/images/Projects/burrpuzzle/motion.png" class="img-fluid rounded shadow" alt="One planning stage">
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-gears"></i> Assembly by disassembly</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  The sequence is searched backwards from the interlocked goal and then reversed, because disassembly is the easier direction: every removal moves away from a fully constrained pose, while assembly must find the one entry order that does not deadlock. Plans were generated for one-, two-, and unlimited-arm budgets, with more arms reducing the number of required actions.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="row">
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/assembly_sequence.gif" data-gall="portfolioGallery" class="venobox" title="Planned assembly sequence">
-                        <img src="assets/images/Projects/burrpuzzle/assembly_sequence.gif" class="img-fluid rounded shadow" alt="Planned assembly sequence">
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/disassembly_sequence.gif" data-gall="portfolioGallery" class="venobox" title="Planned disassembly sequence">
-                        <img src="assets/images/Projects/burrpuzzle/disassembly_sequence.gif" class="img-fluid rounded shadow" alt="Planned disassembly sequence">
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/initial_position.png" data-gall="portfolioGallery" class="venobox" title="Start state: pieces scattered, target ghosted">
-                        <img src="assets/images/Projects/burrpuzzle/initial_position.png" class="img-fluid rounded shadow" alt="Start state">
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/final_position.png" data-gall="portfolioGallery" class="venobox" title="Goal state: the interlocked assembly">
-                        <img src="assets/images/Projects/burrpuzzle/final_position.png" class="img-fluid rounded shadow" alt="Goal state">
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-robot"></i> From simulation to the robot</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  The pick-and-place sequence was validated in ABB RobotStudio with RAPID motion programming and transferred to the physical ABB IRB 14000 YuMi. A MuJoCo scene converted from the real robot's URDF (32 bodies, 60 DoF, 16 actuators) carries the six pieces as free bodies for headless rollout. Current work brings gripper access, arm collision and reach into the scoring itself, so a move no arm can perform is rejected at the stage that proposed it.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="row">
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/puzzle_pieces.jpg" data-gall="portfolioGallery" class="venobox" title="The 3D-printed 6-piece burr">
-                        <img src="assets/images/Projects/burrpuzzle/puzzle_pieces.jpg" class="img-fluid rounded shadow" alt="3D-printed six-piece burr puzzle">
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="img-container mb-3">
-                      <a href="assets/images/Projects/burrpuzzle/mujoco_scene_preview.png" data-gall="portfolioGallery" class="venobox" title="The YuMi scene in MuJoCo, converted from the real ROS URDF">
-                        <img src="assets/images/Projects/burrpuzzle/mujoco_scene_preview.png" class="img-fluid rounded shadow" alt="YuMi scene in MuJoCo">
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-presentation"></i> Southwest Robotics Symposium 2025</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  Presented <em>Dynamic Programming in Cooperative Autonomous Assembly</em>, independent research with Max Gao, arguing that manually sequenced or heuristic assembly plans do not scale to diverse assemblies and that interlocking connections need a formulation reasoning directly about geometry and support. A parallel study asks whether a language model, given solved sub-puzzle traces in context, can propose feasible moves without search &mdash; write-up in progress.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="row">
-                  <div class="col-6">
-                    <div class="img-container mb-3 poster-figure">
-                      <a href="assets/images/Projects/burrpuzzle/swrs_poster.jpeg" data-gall="portfolioGallery" class="venobox" title="Dynamic Programming in Cooperative Autonomous Assembly — SWRS 2025">
-                        <img src="assets/images/Projects/burrpuzzle/swrs_poster.jpeg" class="img-fluid rounded shadow" alt="SWRS 2025 poster">
-                      </a>
-                    </div>
-                  </div>
-                  <div class="col-6">
-                    <div class="img-container mb-3 poster-figure">
-                      <a href="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" data-gall="portfolioGallery" class="venobox" title="Presenting at the Southwest Robotics Symposium, November 2025">
-                        <img src="assets/images/Projects/burrpuzzle/swrs_presenting.jpeg" class="img-fluid rounded shadow" alt="Presenting at the Southwest Robotics Symposium 2025">
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-game"></i></div>
-              <h4 class="title">Robotic Chess Player using Foundation Models</h4>
-              <p class="description">May 2025 - August 2025 <br>
-                Converted chess games in PGN notation into robot demonstrations, using a state machine and operational space control with a UR5 manipulator to play the games on a board in MuJoCo, then fine-tuned the Pi0 vision-language-action model on them.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-key"></i></div>
-              <h4 class="title">Door-Opening Policy with TD3</h4>
-              <p class="description">June 2025 <br>
-                TD3 agent implemented from scratch in PyTorch &mdash; twin critics, delayed and soft target updates, action smoothing, replay buffer &mdash; trained to open a door with a Franka Panda arm in robosuite under joint-velocity control.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/anjalikaushik20/door-robot" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LLM Systems, Inference & Data -->
-        <div class="category-header" data-aos="fade-up">
-          <h3 class="category-title">LLM Systems, Inference &amp; Data</h3>
-        </div>
-
-        <div class="row project-row align-items-center">
-          <div class="col-lg-7" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-speed-meter"></i></div>
-              <h4 class="title">FlashAttention for Llama Inference, in Triton and CUDA</h4>
-              <p class="description">January 2025 - May 2025 &nbsp;·&nbsp; CSE 524, Machine Learning Acceleration <br>
-                A hand-written Triton kernel that tiles Q/K/V into SRAM and fuses matmul &rarr; softmax &rarr; matmul into one pass, dropped into a Llama decoder block. Measured <strong>~4&times; faster inference</strong> and <strong>&gt;10&times;</strong> better memory traffic, bandwidth use and arithmetic intensity against a naive baseline.
-              </p>
-              <div class="project-links">
-                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#faDetails" role="button" aria-expanded="false" aria-controls="faDetails"><i class="icofont-plus-circle"></i> <span class="details-label">Project details</span></a>
-                <a href="https://github.com/anjalikaushik20/FlashAttention-llama" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-                <a href="https://github.com/anjalikaushik20/FlashAttention-llama/blob/main/CSE_524_Final_Report.pdf" class="btn-link" target="_blank"><i class="icofont-file-pdf"></i> Final Report</a>
-                <a href="https://github.com/anjalikaushik20/FlashAttention-llama/raw/main/CSE524_Project_Group_9.mp4" class="btn-link" target="_blank"><i class="icofont-video-alt"></i> Demo Video</a>
-                <a href="https://arxiv.org/abs/2205.14135" class="btn-link" target="_blank"><i class="icofont-paper"></i> FlashAttention Paper</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-5" data-aos="fade-up">
-            <div class="row">
-              <div class="col-6">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/flashattention/time_ms_comparison.png" data-gall="portfolioGallery" class="venobox" title="Inference latency: flash vs. standard attention">
-                    <img src="assets/images/Projects/flashattention/time_ms_comparison.png" class="img-fluid rounded shadow" alt="Latency comparison, flash vs standard attention">
-                  </a>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/flashattention/improvement_factors.png" data-gall="portfolioGallery" class="venobox" title="Improvement factors across metrics">
-                    <img src="assets/images/Projects/flashattention/improvement_factors.png" class="img-fluid rounded shadow" alt="Improvement factors across metrics">
-                  </a>
-                </div>
-              </div>
-            </div>
-            <p class="media-caption">Inference latency and improvement factors, flash vs. standard attention.</p>
-          </div>
-        </div>
-
-        <div class="collapse project-details" id="faDetails">
-          <div class="details-inner">
-
-            <h5 class="detail-heading"><i class="icofont-warning-alt"></i> Attention is memory-bound, not compute-bound</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  A naive implementation computes the full N&times;N score matrix, writes it out to HBM, reloads it to apply softmax, writes it back, and reloads it once more for the second matmul. On-chip SRAM runs at roughly 19 TB/s against HBM's 1.5 TB/s, so the GPU spends its time waiting on memory rather than computing.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/flashattention/roofline_model.png" data-gall="portfolioGallery" class="venobox" title="Roofline model: where each implementation sits against the compute and bandwidth ceilings">
-                    <img src="assets/images/Projects/flashattention/roofline_model.png" class="img-fluid rounded shadow" alt="Roofline model">
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-cube"></i> Tiling, fusion and online softmax</h5>
-            <p class="detail-text">
-              FlashAttention tiles Q, K and V into blocks small enough for SRAM and fuses the whole pipeline into one kernel, so intermediates never round-trip through HBM. The catch is that softmax is a reduction over the whole row. The online softmax algorithm solves it by keeping a running max and normalizer per query row and rescaling the accumulated output whenever the running max shifts &mdash; giving a result mathematically identical to standard softmax attention while only ever holding one tile.
-            </p>
-
-            <h5 class="detail-heading"><i class="icofont-code"></i> Dropping it into Llama</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  Llama's decoder block adds grouped multi-query attention and a KV cache around RMSNorm, RoPE and SwiGLU. This project swaps only the attention sub-block for a <code>@triton.jit</code> kernel that streams over cached K/V one token at a time, leaving everything else untouched, and benchmarks it against a naive baseline on a 15M-parameter Llama2-architecture model trained on TinyStories. Tested on ASU's Sol cluster (NVIDIA A100) and locally on an RTX 4060.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/flashattention/results_02.png" data-gall="portfolioGallery" class="venobox" title="Memory bandwidth vs. sequence length: flash vs. standard attention">
-                    <img src="assets/images/Projects/flashattention/results_02.png" class="img-fluid rounded shadow" alt="Memory bandwidth, flash vs standard attention">
-                  </a>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-
-        <div class="row project-row align-items-center">
-          <div class="col-lg-7" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-chart-line-alt"></i></div>
-              <h4 class="title">Perf-Analyze — Inference Performance Explorer <span class="project-tag">Live demo</span></h4>
-              <p class="description">June 2025 <br>
-                A tool that turns raw LLM inference performance sweeps into decisions for two audiences at once: a go/no-go signal for customers, and config sensitivity for engineers. Any conforming sweep renders live on upload &mdash; including models the app has never seen.
-              </p>
-              <div class="project-links">
-                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#paDetails" role="button" aria-expanded="false" aria-controls="paDetails"><i class="icofont-plus-circle"></i> <span class="details-label">Project details</span></a>
-                <a href="https://huggingface.co/spaces/anjali209/Perf-Analyze" class="btn-link" target="_blank"><i class="icofont-external-link"></i> Live Demo</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-5" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-filter"></i></div>
-              <h4 class="title">Statistically Representative Benchmark Pruning</h4>
-              <p class="description">June 2025 <br>
-                Cut three evaluation benchmarks (LiveCodeBench, AA-LCR, MMMU) to small subsets that preserve model rankings and difficulty distribution, by stratifying on pass rate and spectrally clustering problem-text embeddings within each stratum.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="collapse project-details" id="paDetails">
-          <div class="details-inner">
-
-            <h5 class="detail-heading"><i class="icofont-users-alt-4"></i> Two audiences, one dataset</h5>
-            <p class="detail-text">
-              The projections normally live in a spreadsheet only performance engineers can read, so a customer-facing PM has to decode column names before anyone can act. The tool serves both sides from the same upload: a <strong>customer view</strong> with a go/no-go signal against user-defined requirements, a ranked throughput bar, a performance frontier scatter of throughput against time-to-first-token, and a model &times; workload heatmap; and an <strong>engineer view</strong> with throughput distribution, relative metric comparison, scaling efficiency, config sensitivity curves and a t-SNE cluster map.
-            </p>
-
-            <h5 class="detail-heading"><i class="icofont-upload-alt"></i> Built as a tool, not a page</h5>
-            <p class="detail-text">
-              Eleven models pre-load at startup, but the file-and-column shape is the only contract &mdash; upload a sweep for a model the app has never seen and it renders live, with no rebuild and no code changes. Built with Gradio, pandas and Plotly, deployed on Hugging Face Spaces.
-            </p>
-
-          </div>
-        </div>
-
-
-        <div class="row project-row align-items-center">
-          <div class="col-lg-7" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-database"></i></div>
-              <h4 class="title">OpenArm 2.0 — Robot Data Pipeline &amp; VLA Fine-Tuning</h4>
-              <p class="description">July 2025 - August 2025 <br>
-                An end-to-end pipeline over 50 bimanual teleoperated demonstrations: audit the data, design a labeling schema, curate it into a valid <code>LeRobotDataset</code>, design an evaluation protocol, and fine-tune <strong>OpenVLA-7B</strong> both with LoRA and full-parameter. Checkpoints published to the Hugging Face Hub.
-              </p>
-              <div class="project-links">
-                <a class="btn-link details-toggle collapsed" data-toggle="collapse" href="#oaDetails" role="button" aria-expanded="false" aria-controls="oaDetails"><i class="icofont-plus-circle"></i> <span class="details-label">Project details</span></a>
-                <a href="https://github.com/anjalikaushik20/OpenArm-2.0" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-                <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-lora" class="btn-link" target="_blank"><i class="icofont-brand-appstore"></i> LoRA Checkpoint</a>
-                <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-full" class="btn-link" target="_blank"><i class="icofont-brand-appstore"></i> Full Fine-Tune</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-5" data-aos="fade-up">
-            <div class="row">
-              <div class="col-12">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/openarm/ep000_contact_sheet.png" data-gall="portfolioGallery" class="venobox" title="Contact sheet: one bimanual coffee-making episode">
-                    <img src="assets/images/Projects/openarm/ep000_contact_sheet.png" class="img-fluid rounded shadow" alt="Contact sheet of one teleoperated episode">
-                  </a>
-                </div>
-              </div>
-            </div>
-            <p class="media-caption">One bimanual coffee-making episode as a contact sheet.</p>
-          </div>
-        </div>
-
-        <div class="collapse project-details" id="oaDetails">
-          <div class="details-inner">
-
-            <h5 class="detail-heading"><i class="icofont-search-document"></i> Audit</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  Five findings across 50 episodes, of which only two justify deleting data &mdash; the discipline being to remove data only when the fix is unambiguous and bias-free, and otherwise annotate and defer. The headline measurement: video lags state by <strong>5 frames (100 ms)</strong> in every episode.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/openarm/video_state_lag.png" data-gall="portfolioGallery" class="venobox" title="Video lags state by 5 frames (100 ms)">
-                    <img src="assets/images/Projects/openarm/video_state_lag.png" class="img-fluid rounded shadow" alt="Video to state lag measurement">
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-tags"></i> Labeling</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  A three-level schema (episode / segment / frame) with a weak labeler proposing around 10 segments per episode with no human input, so annotators correct proposals instead of drawing boundaries from scratch. Inter-annotator agreement measured at tIoU 0.589.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/openarm/annotator_mockup.png" data-gall="portfolioGallery" class="venobox" title="The segment annotator: correct proposals rather than draw boundaries from scratch">
-                    <img src="assets/images/Projects/openarm/annotator_mockup.png" class="img-fluid rounded shadow" alt="Segment annotation tool">
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-filter"></i> Curation</h5>
-            <div class="row align-items-center">
-              <div class="col-lg-7">
-                <p class="detail-text">
-                  A config-driven filter registry implementing the audit findings one-for-one, producing a valid <code>LeRobotDataset</code> at 79.7% frame retention, with 16 tests covering alignment and synthetic corruption.
-                </p>
-              </div>
-              <div class="col-lg-5">
-                <div class="img-container mb-3">
-                  <a href="assets/images/Projects/openarm/retention_waterfall.png" data-gall="portfolioGallery" class="venobox" title="Frame retention through the curation filters">
-                    <img src="assets/images/Projects/openarm/retention_waterfall.png" class="img-fluid rounded shadow" alt="Frame retention waterfall">
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <h5 class="detail-heading"><i class="icofont-checked"></i> Evaluation and fine-tuning</h5>
-            <p class="detail-text">
-              The dataset carries no success label, so the evaluation protocol has to create one: three tiers, cheapest first, with a milestone success criterion and episode-level held-out splits. OpenVLA-7B was then fine-tuned both with LoRA and full-parameter for a full epoch. Both checkpoints ship with the action statistics needed to decode the model's bin indices back into joint targets &mdash; weights without that file are not a usable policy.
-            </p>
-
-          </div>
-        </div>
-
-
-        <div class="row project-row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-brain-alt"></i></div>
-              <h4 class="title">Mode Collapse in LLM Math Reasoning</h4>
-              <p class="description">March 2025 - June 2026 &nbsp;·&nbsp; KDD Group, ASU <br>
-                Measured how models trained on synthetic math data lose diversity, by skeletonizing reasoning traces to strip numbers and variables, then clustering the remaining reasoning <em>form</em>. Paired with a GRPO training environment on Qwen3-4B to study how RL shifts that diversity.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-network"></i></div>
-              <h4 class="title">Sim-to-Decision: MDN + LLM for Supply Chain Optimization</h4>
-              <p class="description">March 2025 - June 2026 &nbsp;·&nbsp; KDD Group, ASU <br>
-                Pairs a learned simulator with an LLM decision maker: a Mixture Density Network and LSTM model the stochastic outcome of an action, and the LLM proposes decisions evaluated against that simulated world. Tested across four supply-chain datasets.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/anjalikaushik20/sim-dec-mdn-llm" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Computer Vision & Medical Imaging -->
-
-        <div class="category-header" data-aos="fade-up">
-          <h3 class="category-title">Computer Vision & Medical Imaging</h3>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-video-cam"></i></div>
-              <h4 class="title">Self-Supervised Dense Point Tracking in Turbulent Videos</h4>
-              <p class="description">August 2024 - December 2024 <br>
-                A benchmark for point tracking in videos with induced atmospheric turbulence. Enhanced DINO-Tracker with RAFT-based optical flow refinement and diagnosed its robustness gaps &mdash; a 32% average-Jaccard drop under moderate turbulence, with failures concentrated in occluded, high-blur frames.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4" data-aos="fade-up">
-            <div class="img-container text-center">
-              <a href="assets/images/Projects/dinotracker/turb_bmx_trees.gif" data-gall="portfolioGallery" class="venobox">
-                <img src="assets/images/Projects/dinotracker/turb_bmx_trees.gif" class="img-fluid rounded shadow" style="max-height: 180px;" alt="Point Tracking in Turbulent Videos">
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-medical-sign"></i></div>
-              <h4 class="title">Swin Transformer for Vision Tasks</h4>
-              <p class="description">August 2024 - December 2024 <br>
-                Classification, localization and segmentation on ChestXRay14, NODE21 and ChexMask. Reached 72.64% accuracy training from scratch and 81.78% fine-tuning from ImageNet on ChestXRay14 classification.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4" data-aos="fade-up">
-            <div class="img-container text-center">
-              <a href="assets/images/Projects/swin/lung-mass.jpg" data-gall="portfolioGallery" class="venobox">
-                <img src="assets/images/Projects/swin/lung-mass.jpg" class="img-fluid rounded shadow" style="max-height: 180px;" alt="Lung Mass Detection with Swin Transformer">
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-search-document"></i></div>
-              <h4 class="title">Comparative Study of Video Retrieval Methods</h4>
-              <p class="description">August 2024 - December 2024 <br>
-                Applied PCA, SVD, LDA and K-Means to ResNet, HOG, HOF and colour-histogram feature spaces to rank and retrieve videos by similarity, with centroid-based ranking showing SVD best preserves latent structure.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4" data-aos="fade-up">
-            <div class="img-container h-100 d-flex align-items-center justify-content-center">
-              <div class="row">
-                <div class="col-6">
-                  <div class="img-container video-retrieval-img mb-3">
-                    <a href="assets/images/Projects/multimedia/spectral.png" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/multimedia/spectral.png" class="img-fluid rounded shadow" alt="Video Feature Extraction">
-                    </a>
-                  </div>
-                </div>
-                <div class="col-6">
-                  <div class="img-container video-retrieval-img">
-                    <a href="assets/images/Projects/multimedia/kmeans.png" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/multimedia/kmeans.png" class="img-fluid rounded shadow" alt="Video Similarity Results">
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-chart-bar-graph"></i></div>
-              <h4 class="title">Metamorphosis Automation</h4>
-              <p class="description">Aug 2020 - May 2021 <br>
-                A ResNet-34 model detecting car accidents from real CCTV footage, wired into a pipeline with a REST API and Android/web dashboards that deliver real-time, geo-tagged accident alerts.
-              </p>
-              <div class="project-links">
-                <a href="https://drive.google.com/drive/folders/135DQtahQ1fiCyypZ8YBUHgmm2JntDLUH?usp=sharing" class="btn-link" target="_blank"><i class="icofont-external-link"></i> Google Colab</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4" data-aos="fade-up">
-            <div class="img-container text-center">
-              <a href="assets/images/Projects/metaauto/ma2.png" data-gall="portfolioGallery" class="venobox" title="Metamorphosis Automation">
-                <img src="assets/images/Projects/metaauto/ma2.png" class="img-fluid rounded shadow" style="max-height: 180px;" alt="Metamorphosis Automation accident detection">
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Cloud & Edge Computing -->
-        <div class="category-header" data-aos="fade-up">
-          <h3 class="category-title">Cloud & Edge Computing</h3>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-12" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-connection"></i></div>
-              <h4 class="title">Edge-Based Face Recognition Pipeline using AWS IoT Greengrass</h4>
-              <p class="description">April 2025 - May 2025 <br>
-                A distributed face recognition pipeline across AWS IoT Greengrass, MQTT, Lambda and SQS &mdash; MTCNN detection running on simulated edge devices, FaceNet recognition triggered in the cloud, with device-to-cloud traffic secured through IoT Core policies and certificates.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-12" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-server"></i></div>
-              <h4 class="title">Serverless Face Recognition Pipeline with AWS Lambda & ECR</h4>
-              <p class="description">March 2025 - April 2025 <br>
-                Serverless ML inference on streaming video frames: containerized Lambda functions for MTCNN detection and FaceNet recognition deployed via ECR, decoupled by SQS between the two stages.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-12" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-cloud-upload"></i></div>
-              <h4 class="title">Cloud-Based Face Recognition System Architecture and Optimization</h4>
-              <p class="description">February 2025 - March 2025 <br>
-                A scalable face recognition system on AWS using S3, SQS and dynamic EC2 instances, with a Python web tier, a PyTorch inference tier, and an auto-scaling controller that provisions on demand and holds zero idle instances.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Mobile & Web Development -->
-        <div class="category-header" data-aos="fade-up">
-          <h3 class="category-title">Mobile & Web Development</h3>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-share"></i></div>
-              <h4 class="title">mShare</h4>
-              <p class="description">August 2020 <br>
-                A file-sharing app published on the Google Play Store: high-speed offline transfer over hotspot and QR code, with pause/resume, multi-device sharing and automatic reconnection on network changes, tuned to stay fast on low-end Android devices.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/anjalikaushik20/mShare" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4" data-aos="fade-up">
-            <div class="project-images text-center">
-              <div class="row">
-                <div class="col-4">
-                  <div class="img-container mb-3">
-                    <a href="assets/images/Projects/mshare/shot_1.jpg" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/mshare/shot_1.jpg" class="img-fluid rounded shadow" alt="mShare">
-                    </a>
-                  </div>
-                </div>
-                <div class="col-4">
-                  <div class="img-container mb-3">
-                    <a href="assets/images/Projects/mshare/shot_2.jpg" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/mshare/shot_2.jpg" class="img-fluid rounded shadow" alt="mShare">
-                    </a>
-                  </div>
-                </div>
-                <div class="col-4">
-                  <div class="img-container mb-3">
-                    <a href="assets/images/Projects/mshare/shot_3.jpg" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/mshare/shot_3.jpg" class="img-fluid rounded shadow" alt="mShare">
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-8" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-earth"></i></div>
-              <h4 class="title">COVFeed</h4>
-              <p class="description">Jun 2020 <br>
-                A Flutter app built in a team of two for the International Flutter Hackathon &mdash; a semi-news platform where doctors, nurses and medical staff shared real-time regional health updates during the COVID-19 pandemic.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/dhy3y/DartSmart" class="btn-link" target="_blank"><i class="icofont-github"></i> GitHub Repository</a>
-                <a href="https://www.youtube.com/watch?v=wHLDO3sCh-Q" class="btn-link" target="_blank"><i class="icofont-youtube"></i> Demo Video</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4" data-aos="fade-up">
-            <div class="project-images text-center">
-              <div class="row">
-                <div class="col-4">
-                  <div class="img-container mb-3">
-                    <a href="assets/images/Projects/covfeed/cf1.jpeg" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/covfeed/cf1.jpeg" class="img-fluid rounded shadow" alt="COVFeed">
-                    </a>
-                  </div>
-                </div>
-                <div class="col-4">
-                  <div class="img-container mb-3">
-                    <a href="assets/images/Projects/covfeed/cf2.jpeg" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/covfeed/cf2.jpeg" class="img-fluid rounded shadow" alt="COVFeed">
-                    </a>
-                  </div>
-                </div>
-                <div class="col-4">
-                  <div class="img-container mb-3">
-                    <a href="assets/images/Projects/covfeed/cf6.jpeg" data-gall="portfolioGallery" class="venobox">
-                      <img src="assets/images/Projects/covfeed/cf6.jpeg" class="img-fluid rounded shadow" alt="COVFeed">
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="row project-row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-check-circled"></i></div>
-              <h4 class="title">HabitUp &mdash; Habit Tracking App</h4>
-              <p class="description">March 2022 - June 2022 &nbsp;·&nbsp; Software Development Engineer (Intern), Remote <br>
-                • Built a habit tracking Android application with the Flutter framework and shipped it to the Google Play Store.<br>
-                • The published app went on to support over 100,000 users tracking their habits.
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon-box h-100">
-              <div class="icon"><i class="icofont-comment"></i></div>
-              <h4 class="title">ML Web Apps &mdash; Toxic Comments &amp; Movie Ratings</h4>
-              <p class="description">February 2021 - April 2021 &nbsp;·&nbsp; Machine Learning Engineer (Intern), Technocolabs <br>
-                • <strong>Toxic Comments Classification</strong> &mdash; a Flask web app serving a model that sorts comments into toxicity categories, deployed on Heroku.<br>
-                • <strong>Movie Rating Prediction</strong> &mdash; a Flask web app predicting movie ratings, built as the major project while leading a team of five, also deployed on Heroku.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/anjalikaushik20/Toxic-Comments-Classifier" class="btn-link" target="_blank"><i class="icofont-github"></i> Toxic Comments</a>
-                <a href="https://github.com/anjalikaushik20/Machine-Learning-Team-Group-A-11-feb" class="btn-link" target="_blank"><i class="icofont-github"></i> Movie Ratings</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Services Section -->
-
-        <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-          <p>Feel free to reach out to me if you have any questions, opportunities, or just want to connect!</p>
-        </div>
-
-        <div class="row justify-content-center" data-aos="fade-in">
-
-          <div class="col-lg-8 d-flex align-items-stretch">
-            <div class="info w-100">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="address">
-                    <i class="icofont-google-map"></i>
-                    <h4>Location:</h4>
-                    <p>Tempe, AZ, USA</p>
-                  </div>
-
-                  <div class="email">
-                    <i class="icofont-envelope"></i>
-                    <h4>Email:</h4>
-                    <p><a href="mailto:anjali.kaushik.209@gmail.com">anjali.kaushik.209@gmail.com</a></p>
-                  </div>
-                </div>
-                
-                <div class="col-md-6">
-                  <!-- <div class="phone">
-                    <i class="icofont-phone"></i>
-                    <h4>Call:</h4>
-                    <p><a href="tel:+16232700615">(+1) 623-270-0615</a></p>
-                  </div> -->
-
-                  <div class="document">
-                    <i class="icofont-document-folder"></i>
-                    <h4>Resume</h4>
-                    <p><a href="Resume/Resume_Anjali_Kaushik_Research_Engineer.pdf" download="Anjali_Kaushik_Resume.pdf">Download resume</a></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="more">
+          <h3>More work</h3>
+          <dl>
+            <div class="row"><dt>Mode collapse in LLM math reasoning <span>2025 to 2026</span></dt><dd>Measured how training on synthetic math data narrows the way models reason, with a GRPO training setup on Qwen3-4B.</dd></div>
+            <div class="row"><dt>Sim-to-decision for supply chains <span>2025 to 2026</span></dt><dd>A learned simulator (mixture density network and LSTM) paired with an LLM decision maker, tested on four supply-chain datasets. <a href="https://github.com/anjalikaushik20/sim-dec-mdn-llm">Code</a></dd></div>
+            <div class="row"><dt>Robotic chess player <span>May to August 2025</span></dt><dd>Turned recorded chess games into robot demonstrations with a UR5 arm in MuJoCo, then fine-tuned the Pi0 vision-language-action model on them.</dd></div>
+            <div class="row"><dt>Door opening with TD3 <span>June 2026</span></dt><dd>A TD3 agent written from scratch in PyTorch that trains a Franka Panda arm to open a door in robosuite. <a href="https://github.com/anjalikaushik20/door-robot">Code</a></dd></div>
+            <div class="row"><dt>Face recognition on AWS <span>February to May 2025</span></dt><dd>Three versions of one pipeline: auto-scaling EC2, serverless Lambda with ECR and SQS, and edge devices with IoT Greengrass and MQTT.</dd></div>
+            <div class="row"><dt>Swin Transformer for chest X-rays <span>August to December 2024</span></dt><dd>Classification, localization and segmentation. Reached 81.78% on ChestXRay14 classification with ImageNet pretraining, against 72.64% from scratch.</dd></div>
+            <div class="row"><dt>Video retrieval study <span>August to December 2024</span></dt><dd>Compared PCA, SVD, LDA and k-means over deep and hand-crafted features for finding similar videos.</dd></div>
+            <div class="row"><dt>Metamorphosis Automation <span>2020 to 2021</span></dt><dd>A ResNet-34 model that detects car accidents in CCTV footage and sends geo-tagged alerts to web and Android dashboards.</dd></div>
+            <div class="row"><dt>Mobile and web apps <span>2020 to 2022</span></dt><dd>HabitUp, a Flutter habit tracker that grew to over 100,000 users; <a href="https://github.com/anjalikaushik20/mShare">mShare</a>, an offline file-sharing app for Android; <a href="https://github.com/dhy3y/DartSmart">COVFeed</a>, a hackathon app for regional COVID-19 updates; and a <a href="https://github.com/anjalikaushik20/Toxic-Comments-Classifier">toxic comment classifier</a>.</dd></div>
+          </dl>
         </div>
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
-  </main><!-- End #main -->
+    <section id="experience">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <article class="job">
+          <div><h3>Graduate Research Assistant, thesis</h3><p class="meta">RISE Labs, Arizona State University<br>January 2025 to present</p></div>
+          <ul>
+            <li>Research on robotic assembly of tightly interlocking parts with two arms, advised by Dr. Wenlong Zhang.</li>
+            <li>Built a system in which a large language model writes and refines robot programs in a physics simulator. It solves a six-piece burr puzzle and a range of other assemblies.</li>
+            <li>Presented early results at the Southwest Robotics Symposium, November 2025.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div><h3>Graduate Research Assistant</h3><p class="meta">Knowledge Discovery and Data Mining Group, Arizona State University<br>March 2025 to June 2026</p></div>
+          <ul>
+            <li>Studied mode collapse in LLM math reasoning with a vLLM data-generation pipeline and a GRPO training environment.</li>
+            <li>Developed a simulation-to-decision framework for supply chains that combines a mixture density network, an LSTM simulator and an LLM decision maker.</li>
+            <li>Co-authored DELTA, accepted at ICDM 2025.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div><h3>Associate Analytics Engineer</h3><p class="meta">Shell, Bengaluru, India<br>August 2022 to August 2024</p></div>
+          <ul>
+            <li>Automated financial data workflows with Alteryx and SQL, cutting the team's recurring workload by 40%.</li>
+            <li>Built a Python computer vision model to find and classify regions of interest in lubricant-monitoring images.</li>
+            <li>Automated geomechanical experiments, halving report turnaround for each lab technician.</li>
+            <li>Built a disaster recovery framework covering more than 1,000 applications, saving about 3 working days per team member.</li>
+            <li>Built a dashboard for more than 150 business continuity services and coordinated recovery work with over 20 application owners.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
-  <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+    <section id="background">
+      <div class="wrap cols">
+        <div>
+          <h2>Education</h2>
+          <div class="edu"><h3>Arizona State University</h3><p>Master's in Computer Science</p><p class="meta">August 2024 to January 2027 (expected). GPA 3.72/4</p></div>
+          <div class="edu"><h3>VIT Bhopal University</h3><p>B.Tech in Computer Science</p><p class="meta">July 2018 to May 2022. GPA 8.99/10</p></div>
+        </div>
+        <div>
+          <h2>Skills</h2>
+          <dl class="skills">
+            <div><dt>Languages</dt><dd>Python, C++, SQL, RAPID</dd></div>
+            <div><dt>Robotics and simulation</dt><dd>MuJoCo, ROS and ROS 2, RobotStudio, robosuite, LeRobot</dd></div>
+            <div><dt>Machine learning</dt><dd>PyTorch, reinforcement learning, LLMs, computer vision, TRL</dd></div>
+            <div><dt>Systems and cloud</dt><dd>Triton, vLLM, Nsight, Docker, Linux, AWS</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/jquery/jquery.min.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="assets/vendor/counterup/counterup.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/venobox/venobox.min.js"></script>
-  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>The best way to reach me is by email: <a href="mailto:anjali.kaushik.209@gmail.com">anjali.kaushik.209@gmail.com</a>. I'm based in Tempe, Arizona.</p>
+      </div>
+    </section>
+  </main>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  <footer><div class="wrap">Anjali Kaushik, 2026</div></footer>
+  <script src="assets/js/site.js" defer></script>
 </body>
-
 </html>
