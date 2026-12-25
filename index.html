@@ -214,20 +214,27 @@
               <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-lora">LoRA model</a>
               <a href="https://huggingface.co/anjali209/openvla-7b-aloha-coffee-full">Full fine-tune</a>
             </div>
-            <details>
-              <summary>What the pipeline does</summary>
-              <h4>Audit</h4>
-              <p>Five findings across 50 episodes, only two of which justified removing data. The main one: video lags the robot state by 5 frames (100 ms) in every episode.</p>
-              <img src="assets/images/Projects/openarm/video_state_lag.png" alt="Plot of the lag between video and robot state" loading="lazy">
-              <h4>Labeling and curation</h4>
-              <p>A weak labeler proposes about 10 segments per episode, so annotators correct suggestions instead of starting from nothing. Config-driven filters then keep 79.7% of frames, with 16 tests covering alignment and corrupted input.</p>
-              <img src="assets/images/Projects/openarm/annotator_mockup.png" alt="Annotation tool mockup with four camera views, suggested segments and gripper traces on one timeline" loading="lazy" width="1638" height="1184">
-              <img src="assets/images/Projects/openarm/retention_waterfall.png" alt="Bar chart of frames kept: 100% for audit only, 79.7% for the conservative filters, 41.2% for the aggressive filters" loading="lazy" width="1050" height="600">
-              <h4>Evaluation and fine-tuning</h4>
-              <p>The dataset has no success label, so the evaluation plan defines one from task milestones and holds out whole episodes. Both published models include the action statistics needed to turn model outputs back into joint targets.</p>
-            </details>
           </div>
           <div class="thumb"><img src="assets/images/Projects/openarm/ep000_contact_sheet.png" alt="Camera frames from one coffee-making demonstration" loading="lazy"></div>
+          <details class="wide">
+            <summary>What the pipeline does</summary>
+            <div class="trio">
+              <figure>
+                <a class="frame" href="assets/images/Projects/openarm/video_state_lag.png"><img src="assets/images/Projects/openarm/video_state_lag.png" alt="Plot of the lag between video and robot state" loading="lazy"></a>
+                <figcaption><h4>1. Audit</h4><p>Five findings across 50 episodes, only two of which justified removing data. The main one: video lags the robot state by 5 frames (100 ms) in every episode.</p></figcaption>
+              </figure>
+              <figure>
+                <a class="frame" href="assets/images/Projects/openarm/annotator_mockup.png"><img src="assets/images/Projects/openarm/annotator_mockup.png" alt="Annotation tool mockup with four camera views, suggested segments and gripper traces on one timeline" loading="lazy"></a>
+                <figcaption><h4>2. Label</h4><p>A weak labeler proposes about 10 segments per episode, so annotators correct suggestions on one shared timeline instead of starting from nothing.</p></figcaption>
+              </figure>
+              <figure>
+                <a class="frame" href="assets/images/Projects/openarm/retention_waterfall.png"><img src="assets/images/Projects/openarm/retention_waterfall.png" alt="Bar chart of frames kept: 100% for audit only, 79.7% for the conservative filters, 41.2% for the aggressive filters" loading="lazy"></a>
+                <figcaption><h4>3. Curate</h4><p>Config-driven filters keep 79.7% of frames, with 16 tests covering alignment and corrupted input.</p></figcaption>
+              </figure>
+            </div>
+            <h4>4. Evaluate and fine-tune</h4>
+            <p>The dataset has no success label, so the evaluation plan defines one from task milestones and holds out whole episodes. Both published models include the action statistics needed to turn model outputs back into joint targets.</p>
+          </details>
         </article>
 
         <article class="project">
@@ -236,7 +243,6 @@
             <p class="meta">Gradio, pandas, Plotly. June 2025</p>
             <p>A web tool that turns raw LLM inference benchmarks into decisions. Customers see a clear go or no-go against their requirements; engineers see scaling and configuration sensitivity. New benchmark files render on upload, including models the app has never seen.</p>
             <div class="links"><a href="https://huggingface.co/spaces/anjali209/Perf-Analyze">Live demo</a></div>
-            <img class="shot" src="assets/images/Projects/perfanalyze/heatmap.png" alt="Perf-Analyze heatmap of peak throughput for eleven models across seven workload profiles" loading="lazy" width="1216" height="476">
           </div>
           <div>
             <h3>Representative benchmark pruning</h3>
@@ -265,13 +271,27 @@
             <div class="row"><dt>Door opening with TD3 <span>June 2025</span></dt><dd>A TD3 agent written from scratch in PyTorch that trains a Franka Panda arm to open a door in robosuite. <a href="https://github.com/anjalikaushik20/door-robot">Code</a></dd></div>
             <div class="row"><dt>Face recognition on AWS <span>February to May 2025</span></dt><dd>Three versions of one pipeline: auto-scaling EC2, serverless Lambda with ECR and SQS, and edge devices with IoT Greengrass and MQTT.</dd></div>
             <div class="row"><dt>Swin Transformer for chest X-rays <span>August to December 2024</span></dt><dd>Classification, localization and segmentation. Reached 81.78% on ChestXRay14 classification with ImageNet pretraining, against 72.64% from scratch.</dd></div>
-            <div class="row"><dt>Video retrieval study <span>August to December 2024</span></dt><dd>Compared PCA, SVD, LDA and k-means over deep and hand-crafted features for finding similar videos.
-              <img class="shot" src="assets/images/Projects/multimedia/kmeans.png" alt="Scatter plot of videos grouped into clusters by k-means" loading="lazy" width="557" height="417"></dd></div>
-            <div class="row"><dt>Metamorphosis Automation <span>2020 to 2021</span></dt><dd>A ResNet-34 model that detects car accidents in CCTV footage and sends geo-tagged alerts to web and Android dashboards.
-              <img class="shot" src="assets/images/Projects/metaauto/car_detection.jpg" alt="Traffic camera frame with cars marked by detection boxes" loading="lazy" width="604" height="401"></dd></div>
-            <div class="row"><dt>Mobile and web apps <span>2020 to 2022</span></dt><dd>HabitUp, a Flutter habit tracker that grew to over 100,000 users; <a href="https://github.com/anjalikaushik20/mShare">mShare</a>, an offline file-sharing app for Android; <a href="https://github.com/dhy3y/DartSmart">COVFeed</a>, a hackathon app for regional COVID-19 updates; and a <a href="https://github.com/anjalikaushik20/Toxic-Comments-Classifier">toxic comment classifier</a>.
-              <span class="shots"><img src="assets/images/Projects/mshare/screen_1.jpg" alt="mShare welcome screen" loading="lazy" width="400" height="837"><img src="assets/images/Projects/mshare/screen_2.jpg" alt="mShare home screen" loading="lazy" width="400" height="834"><img src="assets/images/Projects/mshare/screen_3.jpg" alt="mShare file picker screen" loading="lazy" width="400" height="838"></span></dd></div>
           </dl>
+          <div class="trio cards">
+            <article class="card">
+              <div class="frame"><img src="assets/images/Projects/multimedia/kmeans.png" alt="Scatter plot of videos grouped into clusters by k-means" loading="lazy"></div>
+              <h4>Video retrieval study</h4>
+              <p class="meta">August to December 2024</p>
+              <p>Compared PCA, SVD, LDA and k-means over deep and hand-crafted features for finding similar videos.</p>
+            </article>
+            <article class="card">
+              <div class="frame fill"><img src="assets/images/Projects/metaauto/car_detection.jpg" alt="Traffic camera frame with cars marked by detection boxes" loading="lazy"></div>
+              <h4>Metamorphosis Automation</h4>
+              <p class="meta">2020 to 2021</p>
+              <p>A ResNet-34 model that detects car accidents in CCTV footage and sends geo-tagged alerts to web and Android dashboards.</p>
+            </article>
+            <article class="card">
+              <div class="frame phones"><img src="assets/images/Projects/mshare/screen_1.jpg" alt="mShare welcome screen" loading="lazy"><img src="assets/images/Projects/mshare/screen_2.jpg" alt="mShare home screen" loading="lazy"><img src="assets/images/Projects/mshare/screen_3.jpg" alt="mShare file picker screen" loading="lazy"></div>
+              <h4>Mobile and web apps</h4>
+              <p class="meta">2020 to 2022</p>
+              <p>HabitUp, a Flutter habit tracker that grew to over 100,000 users; <a href="https://github.com/anjalikaushik20/mShare">mShare</a>, an offline file-sharing app for Android; <a href="https://github.com/dhy3y/DartSmart">COVFeed</a>, a hackathon app for regional COVID-19 updates; and a <a href="https://github.com/anjalikaushik20/Toxic-Comments-Classifier">toxic comment classifier</a>.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
