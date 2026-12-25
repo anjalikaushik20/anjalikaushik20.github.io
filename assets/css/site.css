@@ -69,6 +69,7 @@ section { padding: 68px 0; border-top: 1px solid var(--line); }
 .project { display: grid; grid-template-columns: 7fr 4fr; gap: 40px; padding: 34px 0; border-top: 1px solid var(--line); align-items: start; }
 .project:first-of-type { border-top: 0; padding-top: 0; }
 .project .thumb img, .project .thumb video { border-radius: 6px; border: 1px solid var(--line); background: #fff; width: 100%; }
+.project .shot { display: block; width: 100%; margin-top: 18px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
 .project .links { margin-top: 12px; font-size: 15.5px; }
 details { margin-top: 14px; }
 summary { cursor: pointer; color: var(--accent); font-weight: 500; font-size: 15.5px; padding: 4px 0; }
@@ -81,6 +82,9 @@ details img { border: 1px solid var(--line); border-radius: 6px; background: #ff
 .more dt { font-weight: 500; }
 .more dt span { display: block; font-weight: 400; color: var(--muted); font-size: 14.5px; }
 .more dd { margin: 0; font-size: 16px; }
+.more .shot { display: block; width: 100%; max-width: 360px; margin-top: 14px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+.more .shots { display: flex; gap: 12px; margin-top: 14px; max-width: 440px; }
+.more .shots img { flex: 1 1 0; min-width: 0; width: 100%; border: 1px solid var(--line); border-radius: 6px; }
 
 /* experience, publications */
 .job { display: grid; grid-template-columns: 4fr 8fr; gap: 8px 32px; padding: 26px 0; border-top: 1px solid var(--line); }
