@@ -182,30 +182,6 @@
 
         <article class="project">
           <div>
-            <h3>FlashAttention for Llama inference</h3>
-            <p class="meta">Triton, CUDA. January to May 2025, with Pratyush Kerhalkar</p>
-            <p>A hand-written Triton kernel that computes attention tile by tile in fast on-chip memory, placed inside a Llama decoder block. It ran about 4&times; faster than a naive baseline and cut memory traffic by more than 10&times;.</p>
-            <div class="links">
-              <a href="https://github.com/anjalikaushik20/FlashAttention-llama">Code</a>
-              <a href="https://github.com/anjalikaushik20/FlashAttention-llama/blob/main/CSE_524_Final_Report.pdf">Report</a>
-              <a href="https://github.com/anjalikaushik20/FlashAttention-llama/raw/main/CSE524_Project_Group_9.mp4">Video</a>
-            </div>
-            <details>
-              <summary>How it works</summary>
-              <h4>Attention waits on memory, not arithmetic</h4>
-              <p>A naive implementation writes the full N&times;N score matrix to HBM, reads it back for the softmax, writes it again, and reads it once more for the second matrix product. The GPU spends most of that time waiting.</p>
-              <img src="assets/images/Projects/flashattention/roofline_model.png" alt="Roofline plot comparing standard and flash attention" loading="lazy">
-              <h4>Tiling with an online softmax</h4>
-              <p>FlashAttention splits Q, K and V into blocks that fit in SRAM and fuses the whole pipeline into one kernel. Softmax normally needs the full row, so the kernel keeps a running maximum and normalizer and rescales as it goes. The result is mathematically identical to standard attention.</p>
-              <h4>Inside Llama</h4>
-              <p>Only the attention block changes. Grouped-query attention, the KV cache, RMSNorm, RoPE and SwiGLU stay as they were. Benchmarks used a 15M-parameter Llama 2 style model on an NVIDIA A100 and an RTX 4060.</p>
-            </details>
-          </div>
-          <div class="thumb"><img src="assets/images/Projects/flashattention/time_ms_comparison.png" alt="Line chart of execution time against sequence length for flash and standard attention" loading="lazy"></div>
-        </article>
-
-        <article class="project">
-          <div>
             <h3>OpenArm 2.0: robot data pipeline and VLA fine-tuning</h3>
             <p class="meta">LeRobot, OpenVLA, PyTorch. July to August 2025</p>
             <p>An end-to-end pipeline over 50 two-arm teleoperated demonstrations: audit the data, design labels, curate a valid LeRobot dataset, plan the evaluation, and fine-tune OpenVLA-7B with both LoRA and full-parameter training.</p>
@@ -216,8 +192,8 @@
             </div>
           </div>
           <div class="thumb"><img src="assets/images/Projects/openarm/ep000_contact_sheet.png" alt="Camera frames from one coffee-making demonstration" loading="lazy"></div>
-          <details class="wide">
-            <summary>What the pipeline does</summary>
+          <div class="wide">
+            <h4>What the pipeline does</h4>
             <div class="trio">
               <figure>
                 <a class="frame" href="assets/images/Projects/openarm/video_state_lag.png"><img src="assets/images/Projects/openarm/video_state_lag.png" alt="Plot of the lag between video and robot state" loading="lazy"></a>
@@ -234,6 +210,34 @@
             </div>
             <h4>4. Evaluate and fine-tune</h4>
             <p>The dataset has no success label, so the evaluation plan defines one from task milestones and holds out whole episodes. Both published models include the action statistics needed to turn model outputs back into joint targets.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>FlashAttention for Llama inference</h3>
+            <p class="meta">Triton, CUDA. January to May 2025, with Pratyush Kerhalkar</p>
+            <p>A hand-written Triton kernel that computes attention tile by tile in fast on-chip memory, placed inside a Llama decoder block. In our benchmarks it ran about 300 to 2,900 times faster than a simple baseline that loops over tokens one at a time, and the gap grew with sequence length.</p>
+            <div class="links">
+              <a href="https://github.com/anjalikaushik20/FlashAttention-llama">Code</a>
+              <a href="https://github.com/anjalikaushik20/FlashAttention-llama/blob/main/CSE_524_Final_Report.pdf">Report</a>
+              <a href="https://github.com/anjalikaushik20/FlashAttention-llama/raw/main/CSE524_Project_Group_9.mp4">Video</a>
+            </div>
+          </div>
+          <div class="thumb"><img src="assets/images/Projects/flashattention/time_ms_comparison.png" alt="Line chart of execution time against sequence length for flash and standard attention" loading="lazy"></div>
+          <details class="wide">
+            <summary>How it works</summary>
+            <div class="split">
+              <div>
+                <h4>Attention waits on memory, not arithmetic</h4>
+                <p>A naive implementation writes the full N&times;N score matrix to HBM, reads it back for the softmax, writes it again, and reads it once more for the second matrix product. The GPU spends most of that time waiting.</p>
+                <h4>Tiling with an online softmax</h4>
+                <p>FlashAttention splits Q, K and V into blocks that fit in SRAM and fuses the whole pipeline into one kernel. Softmax normally needs the full row, so the kernel keeps a running maximum and normalizer and rescales as it goes. The result is mathematically identical to standard attention.</p>
+                <h4>Inside Llama</h4>
+                <p>Only the attention block changes. Grouped-query attention, the KV cache, RMSNorm, RoPE and SwiGLU stay as they were. Benchmarks used a 15M-parameter Llama 2 style model on an NVIDIA A100 and an RTX 4060.</p>
+              </div>
+              <a class="frame" href="assets/images/Projects/flashattention/roofline_model.png"><img src="assets/images/Projects/flashattention/roofline_model.png" alt="Roofline plot comparing standard and flash attention" loading="lazy"></a>
+            </div>
           </details>
         </article>
 
